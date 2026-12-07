@@ -859,6 +859,86 @@
       }
     ]
   },
+  "cacu_notes/cacu_hand_note/note_cacu_13.pdf": {
+    "sha256": "80d3ea43b381299953d19d65565a1c4b84347517c9fd964e85c8cd803d3d9d7e",
+    "pages": [
+      {
+        "src": "manuscripts/80d3ea43b3812999/page-01.webp",
+        "width": 911,
+        "height": 1177
+      },
+      {
+        "src": "manuscripts/80d3ea43b3812999/page-02.webp",
+        "width": 911,
+        "height": 1177
+      },
+      {
+        "src": "manuscripts/80d3ea43b3812999/page-03.webp",
+        "width": 911,
+        "height": 1177
+      }
+    ]
+  },
+  "cacu_notes/cacu_hand_note/note_cacu_14.pdf": {
+    "sha256": "c0c6ef8d5a45f16c0078d4b32cb81807a548de3ce53ced1906b1626769cc8533",
+    "pages": [
+      {
+        "src": "manuscripts/c0c6ef8d5a45f16c/page-01.webp",
+        "width": 911,
+        "height": 1177
+      },
+      {
+        "src": "manuscripts/c0c6ef8d5a45f16c/page-02.webp",
+        "width": 911,
+        "height": 1177
+      },
+      {
+        "src": "manuscripts/c0c6ef8d5a45f16c/page-03.webp",
+        "width": 911,
+        "height": 1177
+      },
+      {
+        "src": "manuscripts/c0c6ef8d5a45f16c/page-04.webp",
+        "width": 911,
+        "height": 1177
+      },
+      {
+        "src": "manuscripts/c0c6ef8d5a45f16c/page-05.webp",
+        "width": 911,
+        "height": 1177
+      },
+      {
+        "src": "manuscripts/c0c6ef8d5a45f16c/page-06.webp",
+        "width": 911,
+        "height": 1177
+      },
+      {
+        "src": "manuscripts/c0c6ef8d5a45f16c/page-07.webp",
+        "width": 911,
+        "height": 1177
+      },
+      {
+        "src": "manuscripts/c0c6ef8d5a45f16c/page-08.webp",
+        "width": 911,
+        "height": 1177
+      },
+      {
+        "src": "manuscripts/c0c6ef8d5a45f16c/page-09.webp",
+        "width": 911,
+        "height": 1177
+      },
+      {
+        "src": "manuscripts/c0c6ef8d5a45f16c/page-10.webp",
+        "width": 911,
+        "height": 1177
+      },
+      {
+        "src": "manuscripts/c0c6ef8d5a45f16c/page-11.webp",
+        "width": 911,
+        "height": 1177
+      }
+    ]
+  },
   "cacu_notes/cacu_hand_note/note_cacu_2.pdf": {
     "sha256": "cd6579f8996f4736e6d28d01e006c4b548bd3c7fd57ea2c8a5b431b3b458fe52",
     "pages": [
@@ -1499,71 +1579,6 @@
       },
       {
         "src": "manuscripts/41ebc3f5366ed17e/page-61.webp",
-        "width": 911,
-        "height": 1177
-      }
-    ]
-  },
-  "cacu_notes/cacu_hand_note/note_cacu_13.pdf": {
-    "sha256": "80d3ea43b381299953d19d65565a1c4b84347517c9fd964e85c8cd803d3d9d7e",
-    "pages": [
-      {
-        "src": "manuscripts/80d3ea43b3812999/page-01.webp",
-        "width": 911,
-        "height": 1177
-      },
-      {
-        "src": "manuscripts/80d3ea43b3812999/page-02.webp",
-        "width": 911,
-        "height": 1177
-      },
-      {
-        "src": "manuscripts/80d3ea43b3812999/page-03.webp",
-        "width": 911,
-        "height": 1177
-      }
-    ]
-  },
-  "cacu_notes/cacu_hand_note/note_cacu_14.pdf": {
-    "sha256": "993932ff2660b2c6010a727ab2fc87aa86d3c05d7ba5552e08827d68ece907ab",
-    "pages": [
-      {
-        "src": "manuscripts/993932ff2660b2c6/page-01.webp",
-        "width": 911,
-        "height": 1177
-      },
-      {
-        "src": "manuscripts/993932ff2660b2c6/page-02.webp",
-        "width": 911,
-        "height": 1177
-      },
-      {
-        "src": "manuscripts/993932ff2660b2c6/page-03.webp",
-        "width": 911,
-        "height": 1177
-      },
-      {
-        "src": "manuscripts/993932ff2660b2c6/page-04.webp",
-        "width": 911,
-        "height": 1177
-      },
-      {
-        "src": "manuscripts/993932ff2660b2c6/page-05.webp",
-        "width": 911,
-        "height": 1177
-      },
-      {
-        "src": "manuscripts/993932ff2660b2c6/page-06.webp",
-        "width": 911,
-        "height": 1177
-      },
-      {
-        "src": "manuscripts/993932ff2660b2c6/page-07.webp",
-        "width": 911,
-        "height": 1177
-      },
-      {
-        "src": "manuscripts/993932ff2660b2c6/page-08.webp",
         "width": 911,
         "height": 1177
       }
