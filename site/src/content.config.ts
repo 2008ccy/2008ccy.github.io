@@ -10,8 +10,7 @@ const posts = defineCollection({
   loader: glob({
     pattern: [
       "**/[^_]*.{md,mdx}",
-      "!**/lianlg_md_note/**",
-      "!**/cacu_md_note/**",
+      "!**/_*/**",
     ],
     base: `./${BLOG_PATH}`,
   }),

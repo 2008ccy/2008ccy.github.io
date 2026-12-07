@@ -23,6 +23,12 @@ pnpm-debug.log*
 # jetbrains setting folder
 .idea/
 
+# obsidian vault config
+.obsidian/
+
+# Local archive of retired md_note directories before manual Finder cleanup
+/note/_archive_old_md_note/
+
 # pagefind
 site/public/pagefind
 
