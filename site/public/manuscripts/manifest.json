@@ -179,6 +179,76 @@
       }
     ]
   },
+  "linalg_notes/linalg_hand_note/note_linalg_13.pdf": {
+    "sha256": "01ca5044ab6f736c3a8abaef92678e90833d1e434654839f5cf3672efbe5adbb",
+    "pages": [
+      {
+        "src": "manuscripts/01ca5044ab6f736c/page-01.webp",
+        "width": 911,
+        "height": 1177
+      },
+      {
+        "src": "manuscripts/01ca5044ab6f736c/page-02.webp",
+        "width": 911,
+        "height": 1177
+      },
+      {
+        "src": "manuscripts/01ca5044ab6f736c/page-03.webp",
+        "width": 911,
+        "height": 1177
+      },
+      {
+        "src": "manuscripts/01ca5044ab6f736c/page-04.webp",
+        "width": 911,
+        "height": 1177
+      },
+      {
+        "src": "manuscripts/01ca5044ab6f736c/page-05.webp",
+        "width": 911,
+        "height": 1177
+      },
+      {
+        "src": "manuscripts/01ca5044ab6f736c/page-06.webp",
+        "width": 911,
+        "height": 1177
+      },
+      {
+        "src": "manuscripts/01ca5044ab6f736c/page-07.webp",
+        "width": 911,
+        "height": 1177
+      },
+      {
+        "src": "manuscripts/01ca5044ab6f736c/page-08.webp",
+        "width": 911,
+        "height": 1177
+      }
+    ]
+  },
+  "linalg_notes/linalg_hand_note/note_linalg_14.pdf": {
+    "sha256": "984805bd8d98cbb74ca428d87d8e4dcb60fa72631943d78887ecdb021254e136",
+    "pages": [
+      {
+        "src": "manuscripts/984805bd8d98cbb7/page-01.webp",
+        "width": 911,
+        "height": 1177
+      },
+      {
+        "src": "manuscripts/984805bd8d98cbb7/page-02.webp",
+        "width": 911,
+        "height": 1177
+      },
+      {
+        "src": "manuscripts/984805bd8d98cbb7/page-03.webp",
+        "width": 911,
+        "height": 1177
+      },
+      {
+        "src": "manuscripts/984805bd8d98cbb7/page-04.webp",
+        "width": 911,
+        "height": 1177
+      }
+    ]
+  },
   "linalg_notes/linalg_hand_note/note_linalg_1_副本.pdf": {
     "sha256": "82e1b5f8841d8c9c241337db4bcb4a23dbb1fc7154049519756889d3dbf45691",
     "pages": [
@@ -939,6 +1009,46 @@
       }
     ]
   },
+  "cacu_notes/cacu_hand_note/note_cacu_15.pdf": {
+    "sha256": "4937dcb34e5616a244e6fb5f80ed244c86c1c1562e89ad1b3341b376b7ad36a4",
+    "pages": [
+      {
+        "src": "manuscripts/4937dcb34e5616a2/page-01.webp",
+        "width": 911,
+        "height": 1177
+      },
+      {
+        "src": "manuscripts/4937dcb34e5616a2/page-02.webp",
+        "width": 911,
+        "height": 1177
+      },
+      {
+        "src": "manuscripts/4937dcb34e5616a2/page-03.webp",
+        "width": 911,
+        "height": 1177
+      },
+      {
+        "src": "manuscripts/4937dcb34e5616a2/page-04.webp",
+        "width": 911,
+        "height": 1177
+      },
+      {
+        "src": "manuscripts/4937dcb34e5616a2/page-05.webp",
+        "width": 911,
+        "height": 1177
+      },
+      {
+        "src": "manuscripts/4937dcb34e5616a2/page-06.webp",
+        "width": 911,
+        "height": 1177
+      },
+      {
+        "src": "manuscripts/4937dcb34e5616a2/page-07.webp",
+        "width": 911,
+        "height": 1177
+      }
+    ]
+  },
   "cacu_notes/cacu_hand_note/note_cacu_2.pdf": {
     "sha256": "cd6579f8996f4736e6d28d01e006c4b548bd3c7fd57ea2c8a5b431b3b458fe52",
     "pages": [
@@ -1584,111 +1694,41 @@
       }
     ]
   },
-  "linalg_notes/linalg_hand_note/note_linalg_13.pdf": {
-    "sha256": "01ca5044ab6f736c3a8abaef92678e90833d1e434654839f5cf3672efbe5adbb",
+  "linalg_notes/linalg_hand_note/note_linalg_15.pdf": {
+    "sha256": "947b62d0ae6f04eadbf9580007567e2216b043bfbb46d8b9f8747c8644502e12",
     "pages": [
       {
-        "src": "manuscripts/01ca5044ab6f736c/page-01.webp",
+        "src": "manuscripts/947b62d0ae6f04ea/page-01.webp",
         "width": 911,
         "height": 1177
       },
       {
-        "src": "manuscripts/01ca5044ab6f736c/page-02.webp",
+        "src": "manuscripts/947b62d0ae6f04ea/page-02.webp",
         "width": 911,
         "height": 1177
       },
       {
-        "src": "manuscripts/01ca5044ab6f736c/page-03.webp",
-        "width": 911,
-        "height": 1177
-      },
-      {
-        "src": "manuscripts/01ca5044ab6f736c/page-04.webp",
-        "width": 911,
-        "height": 1177
-      },
-      {
-        "src": "manuscripts/01ca5044ab6f736c/page-05.webp",
-        "width": 911,
-        "height": 1177
-      },
-      {
-        "src": "manuscripts/01ca5044ab6f736c/page-06.webp",
-        "width": 911,
-        "height": 1177
-      },
-      {
-        "src": "manuscripts/01ca5044ab6f736c/page-07.webp",
-        "width": 911,
-        "height": 1177
-      },
-      {
-        "src": "manuscripts/01ca5044ab6f736c/page-08.webp",
+        "src": "manuscripts/947b62d0ae6f04ea/page-03.webp",
         "width": 911,
         "height": 1177
       }
     ]
   },
-  "linalg_notes/linalg_hand_note/note_linalg_14.pdf": {
-    "sha256": "984805bd8d98cbb74ca428d87d8e4dcb60fa72631943d78887ecdb021254e136",
+  "cacu_notes/cacu_hand_note/note_cacu_16.pdf": {
+    "sha256": "05ecfbba27614ea2fb061aad85f01a1e219604f0425d0f65aa899579a9d5acc3",
     "pages": [
       {
-        "src": "manuscripts/984805bd8d98cbb7/page-01.webp",
+        "src": "manuscripts/05ecfbba27614ea2/page-01.webp",
         "width": 911,
         "height": 1177
       },
       {
-        "src": "manuscripts/984805bd8d98cbb7/page-02.webp",
+        "src": "manuscripts/05ecfbba27614ea2/page-02.webp",
         "width": 911,
         "height": 1177
       },
       {
-        "src": "manuscripts/984805bd8d98cbb7/page-03.webp",
-        "width": 911,
-        "height": 1177
-      },
-      {
-        "src": "manuscripts/984805bd8d98cbb7/page-04.webp",
-        "width": 911,
-        "height": 1177
-      }
-    ]
-  },
-  "cacu_notes/cacu_hand_note/note_cacu_15.pdf": {
-    "sha256": "4937dcb34e5616a244e6fb5f80ed244c86c1c1562e89ad1b3341b376b7ad36a4",
-    "pages": [
-      {
-        "src": "manuscripts/4937dcb34e5616a2/page-01.webp",
-        "width": 911,
-        "height": 1177
-      },
-      {
-        "src": "manuscripts/4937dcb34e5616a2/page-02.webp",
-        "width": 911,
-        "height": 1177
-      },
-      {
-        "src": "manuscripts/4937dcb34e5616a2/page-03.webp",
-        "width": 911,
-        "height": 1177
-      },
-      {
-        "src": "manuscripts/4937dcb34e5616a2/page-04.webp",
-        "width": 911,
-        "height": 1177
-      },
-      {
-        "src": "manuscripts/4937dcb34e5616a2/page-05.webp",
-        "width": 911,
-        "height": 1177
-      },
-      {
-        "src": "manuscripts/4937dcb34e5616a2/page-06.webp",
-        "width": 911,
-        "height": 1177
-      },
-      {
-        "src": "manuscripts/4937dcb34e5616a2/page-07.webp",
+        "src": "manuscripts/05ecfbba27614ea2/page-03.webp",
         "width": 911,
         "height": 1177
       }
