@@ -144,7 +144,12 @@ for (
     <h1 class="text-accent text-2xl font-bold sm:text-3xl">{paper.title}</h1>
     <div class="reading-meta">
       <p>
-        {subject.title} · 题目 {questionPages.length} 页 · 答案 {answers.length} 题
+        {[
+          subject.title,
+          ...paper.tags,
+          `题目 ${questionPages.length} 页`,
+          `答案 ${answers.length} 题`,
+        ].join(" · ")}
       </p>
       {
         paper.mediaType === "application/pdf" && (

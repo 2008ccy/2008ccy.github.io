@@ -18,12 +18,14 @@ const mediaTypes = {
 export async function examPapers(homepageRoot) {
   let hidden = [];
   let titles = {};
+  let tags = {};
   try {
     const catalog = JSON.parse(
       await readFile(resolve(homepageRoot, "test/catalog.json"), "utf8")
     );
     hidden = catalog.hidden ?? [];
     titles = catalog.titles ?? {};
+    tags = catalog.tags ?? {};
     if (
       !titles ||
       typeof titles !== "object" ||
@@ -34,6 +36,19 @@ export async function examPapers(homepageRoot) {
     )
       throw new Error(
         "test/catalog.json 的 titles 必须是文件相对路径与非空标题的对应表"
+      );
+    if (
+      !tags ||
+      typeof tags !== "object" ||
+      Array.isArray(tags) ||
+      Object.values(tags).some(
+        list =>
+          !Array.isArray(list) ||
+          list.some(tag => typeof tag !== "string" || !tag.trim())
+      )
+    )
+      throw new Error(
+        "test/catalog.json 的 tags 必须是文件相对路径与非空标签数组的对应表"
       );
     if (!Array.isArray(hidden) || hidden.some(path => typeof path !== "string"))
       throw new Error("test/catalog.json 的 hidden 必须是文件相对路径数组");
@@ -56,16 +71,17 @@ export async function examPapers(homepageRoot) {
     for (const source of await filesIn(directory, Object.keys(mediaTypes))) {
       const filename = relative(directory, source).split(sep).join("/");
       const extension = extname(source);
+      const route = `${subject.id}/${filename}`;
       papers.push({
         subject: subject.id,
-        title:
-          titles[`${subject.id}/${filename}`] ?? basename(source, extension),
+        title: titles[route] ?? basename(source, extension),
+        tags: [...new Set((tags[route] ?? []).map(tag => tag.trim()))],
         filename,
         source,
-        route: `${subject.id}/${filename}`,
+        route,
         readerRoute: `${subject.id}/${filename.slice(0, -extension.length)}`,
         mediaType: mediaTypes[extension.toLowerCase()],
-        hidden: hiddenRoutes.has(`${subject.id}/${filename}`),
+        hidden: hiddenRoutes.has(route),
       });
     }
   }

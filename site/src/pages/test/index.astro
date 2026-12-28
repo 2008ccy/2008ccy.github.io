@@ -11,67 +11,245 @@ import config from "@/config";
 
 const root = fileURLToPath(new URL("../../../../", import.meta.url));
 const papers = (await examPapers(root)).filter(paper => !paper.hidden);
+
+const tagOrder = ["期中", "期末"];
+const allTags = [...new Set(papers.flatMap(paper => paper.tags))].sort(
+  (a, b) => {
+    const ia = tagOrder.indexOf(a);
+    const ib = tagOrder.indexOf(b);
+    if (ia !== -1 && ib !== -1) return ia - ib;
+    if (ia !== -1) return -1;
+    if (ib !== -1) return 1;
+    return a.localeCompare(b, "zh-CN");
+  }
+);
+const tagCounts = Object.fromEntries(
+  allTags.map(tag => [tag, papers.filter(paper => paper.tags.includes(tag)).length])
+);
 ---
 
 <Layout
   title={`题库｜${config.site.title}`}
-  description="按微积分、线性代数分类整理的试卷与参考答案。"
+  description="按微积分、线性代数分类整理的期中与期末试卷及参考答案。"
 >
   <Header />
   <Breadcrumb />
-  <Main pageTitle="题库" pageDesc="按学科整理的试卷与参考答案。" indexForSearch>
-    <nav aria-label="题库学科" class="subject-nav">
-      {
-        examSubjects.map(subject => (
-          <a href={`#${subject.id}`}>{subject.title}</a>
-        ))
-      }
-    </nav>
-    {
-      examSubjects.map(subject => {
-        const subjectPapers = papers.filter(
-          paper => paper.subject === subject.id
-        );
-        return (
-          <section id={subject.id} aria-labelledby={`${subject.id}-heading`}>
-            <div class="subject-heading">
-              <>
-                <h2 id={`${subject.id}-heading`}>{subject.title}</h2>
-                <span>{subjectPapers.length} 份资料</span>
-              </>
+  <Main pageTitle="题库" pageDesc="按学科与考试阶段整理的试卷与参考答案。" indexForSearch>
+    <div data-exam-list>
+      <div class="exam-toolbar">
+        <nav aria-label="题库学科" class="subject-nav">
+          {
+            examSubjects.map(subject => (
+              <a href={`#${subject.id}`}>{subject.title}</a>
+            ))
+          }
+        </nav>
+        {
+          allTags.length > 0 && (
+            <div class="tag-filter" role="group" aria-label="按阶段筛选试卷">
+              <button
+                type="button"
+                class="filter-pill is-active"
+                data-exam-tag=""
+                aria-pressed="true"
+              >
+                全部 ({papers.length})
+              </button>
+              {allTags.map(tag => (
+                <button
+                  type="button"
+                  class="filter-pill"
+                  data-exam-tag={tag}
+                  aria-pressed="false"
+                >
+                  {tag} ({tagCounts[tag]})
+                </button>
+              ))}
             </div>
-            {subjectPapers.length > 0 ? (
-              <ul class="paper-list">
-                {subjectPapers.map(paper => (
-                  <li>
-                    <a
-                      href={getAssetPath(
-                        `test/read/${paper.readerRoute.split("/").map(encodeURIComponent).join("/")}/`
-                      )}
-                    >
-                      <span class="paper-title">{paper.title}</span>
-                      <span class="paper-format">阅读 →</span>
-                    </a>
-                  </li>
-                ))}
-              </ul>
-            ) : (
-              <p class="empty-copy">暂无试卷，后续会在这里补充。</p>
-            )}
-          </section>
-        );
-      })
-    }
+          )
+        }
+      </div>
+      {
+        examSubjects.map(subject => {
+          const subjectPapers = papers.filter(
+            paper => paper.subject === subject.id
+          );
+          return (
+            <section
+              id={subject.id}
+              data-subject-section
+              aria-labelledby={`${subject.id}-heading`}
+            >
+              <div class="subject-heading">
+                <>
+                  <h2 id={`${subject.id}-heading`}>{subject.title}</h2>
+                  <span data-subject-count>{subjectPapers.length} 份资料</span>
+                </>
+              </div>
+              {subjectPapers.length > 0 ? (
+                <>
+                  <ul class="paper-list">
+                    {subjectPapers.map(paper => (
+                      <li data-paper-tags={JSON.stringify(paper.tags)}>
+                        <a
+                          href={getAssetPath(
+                            `test/read/${paper.readerRoute.split("/").map(encodeURIComponent).join("/")}/`
+                          )}
+                        >
+                          <span class="paper-main">
+                            <span class="paper-title">{paper.title}</span>
+                            {paper.tags.length > 0 && (
+                              <span class="paper-tags">
+                                {paper.tags.map(tag => (
+                                  <span
+                                    class:list={[
+                                      "paper-tag",
+                                      tag === "期末" && "paper-tag--final",
+                                    ]}
+                                  >
+                                    {tag}
+                                  </span>
+                                ))}
+                              </span>
+                            )}
+                          </span>
+                          <span class="paper-format">阅读 →</span>
+                        </a>
+                      </li>
+                    ))}
+                  </ul>
+                  <p class="empty-copy" data-subject-empty hidden>
+                    当前筛选下暂无该学科试卷。
+                  </p>
+                </>
+              ) : (
+                <p class="empty-copy">暂无试卷，后续会在这里补充。</p>
+              )}
+            </section>
+          );
+        })
+      }
+    </div>
   </Main>
   <Footer />
 </Layout>
 
+<script>
+  let controller: AbortController | undefined;
+
+  function setupExamFilter() {
+    controller?.abort();
+    controller = new AbortController();
+    const { signal } = controller;
+
+    const root = document.querySelector<HTMLElement>("[data-exam-list]");
+    if (!root) return;
+
+    const buttons = Array.from(
+      root.querySelectorAll<HTMLButtonElement>("[data-exam-tag]")
+    );
+    const validTags = new Set(buttons.map(btn => btn.dataset.examTag ?? ""));
+    const sections = Array.from(
+      root.querySelectorAll<HTMLElement>("[data-subject-section]")
+    ).map(section => ({
+      count: section.querySelector<HTMLElement>("[data-subject-count]"),
+      empty: section.querySelector<HTMLElement>("[data-subject-empty]"),
+      items: Array.from(
+        section.querySelectorAll<HTMLElement>("[data-paper-tags]")
+      ).map(el => ({
+        el,
+        tags: JSON.parse(el.dataset.paperTags ?? "[]") as string[],
+      })),
+    }));
+
+    function applyFilter(selected: string, updateUrl = false) {
+      const activeTag = validTags.has(selected) ? selected : "";
+      for (const btn of buttons) {
+        const isActive = (btn.dataset.examTag ?? "") === activeTag;
+        btn.classList.toggle("is-active", isActive);
+        btn.setAttribute("aria-pressed", String(isActive));
+      }
+      for (const section of sections) {
+        let visible = 0;
+        for (const item of section.items) {
+          const match = !activeTag || item.tags.includes(activeTag);
+          item.el.hidden = !match;
+          if (match) visible++;
+        }
+        if (section.count) section.count.textContent = `${visible} 份资料`;
+        if (section.empty) section.empty.hidden = visible > 0;
+      }
+      if (updateUrl) {
+        const url = new URL(window.location.href);
+        if (activeTag) url.searchParams.set("tag", activeTag);
+        else url.searchParams.delete("tag");
+        window.history.replaceState({}, "", url);
+      }
+    }
+
+    for (const btn of buttons) {
+      btn.addEventListener(
+        "click",
+        () => applyFilter(btn.dataset.examTag ?? "", true),
+        { signal }
+      );
+    }
+
+    const syncFromUrl = () => {
+      const tag = new URLSearchParams(window.location.search).get("tag") ?? "";
+      applyFilter(tag, false);
+    };
+
+    window.addEventListener("popstate", syncFromUrl, { signal });
+    syncFromUrl();
+  }
+
+  document.addEventListener("astro:page-load", setupExamFilter);
+  document.addEventListener("astro:before-swap", () => controller?.abort());
+</script>
+
 <style>
+  .exam-toolbar {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 1rem 1.5rem;
+    margin-bottom: 1.75rem;
+  }
   .subject-nav {
     display: flex;
     gap: 1.5rem;
-    margin-bottom: 2rem;
     font-size: 0.9rem;
+  }
+  .tag-filter {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5rem;
+  }
+  .filter-pill {
+    border: 1px solid var(--border);
+    border-radius: 999px;
+    background: var(--background);
+    color: var(--muted-foreground);
+    padding: 0.3rem 0.75rem;
+    font-size: 0.8rem;
+    line-height: 1.4;
+    cursor: pointer;
+    transition:
+      border-color 0.15s ease,
+      color 0.15s ease,
+      background-color 0.15s ease;
+  }
+  .filter-pill:hover,
+  .filter-pill:focus-visible {
+    border-color: var(--accent);
+    color: var(--accent);
+  }
+  .filter-pill.is-active {
+    border-color: var(--accent);
+    background: var(--accent);
+    color: var(--background);
   }
   a:hover {
     color: var(--accent);
@@ -102,20 +280,46 @@ const papers = (await examPapers(root)).filter(paper => !paper.hidden);
   .paper-list {
     margin-top: 1rem;
   }
-  .paper-list li + li {
+  .paper-list li:not([hidden]) ~ li {
     border-top: 1px solid var(--border);
   }
   .paper-list a {
     display: flex;
-    align-items: baseline;
+    align-items: center;
     justify-content: space-between;
-    gap: 1.25rem;
+    gap: 1rem;
     padding-block: 0.9rem;
     font-size: 0.95rem;
+  }
+  .paper-main {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 0.5rem 0.65rem;
+    min-width: 0;
   }
   .paper-title {
     min-width: 0;
     overflow-wrap: anywhere;
+  }
+  .paper-tags {
+    display: inline-flex;
+    flex-wrap: wrap;
+    gap: 0.35rem;
+  }
+  .paper-tag {
+    display: inline-block;
+    border: 1px solid var(--border);
+    border-radius: 0.25rem;
+    padding: 0.08rem 0.45rem;
+    font-size: 0.72rem;
+    line-height: 1.45;
+    color: var(--muted-foreground);
+    white-space: nowrap;
+  }
+  .paper-tag--final {
+    border-color: color-mix(in srgb, var(--accent) 45%, var(--border));
+    color: var(--accent);
   }
   .empty-copy {
     color: var(--muted-foreground);

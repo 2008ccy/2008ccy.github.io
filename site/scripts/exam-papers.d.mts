@@ -1,6 +1,7 @@
 export interface ExamPaper {
   subject: string;
   title: string;
+  tags: string[];
   filename: string;
   source: string;
   route: string;
