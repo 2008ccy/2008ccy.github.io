@@ -1,4 +1,1205 @@
 {
+  "cacu_test/16-17微积分期末真题.pdf": {
+    "sha256": "ebe53b4a2fde4a94126a55564b4f17f154e7215458ccbf384da11b8c8df157a5",
+    "answersStart": 2,
+    "pages": [
+      {
+        "src": "exams/ebe53b4a2fde4a94/page-01.webp",
+        "width": 3200,
+        "height": 4526
+      },
+      {
+        "src": "exams/ebe53b4a2fde4a94/page-02.webp",
+        "width": 1191,
+        "height": 1684
+      },
+      {
+        "src": "exams/ebe53b4a2fde4a94/page-03.webp",
+        "width": 1191,
+        "height": 1684
+      },
+      {
+        "src": "exams/ebe53b4a2fde4a94/page-04.webp",
+        "width": 1191,
+        "height": 1684
+      }
+    ],
+    "answers": [
+      {
+        "id": "1",
+        "label": "第1题",
+        "sourcePages": [
+          2
+        ],
+        "src": "exams/ebe53b4a2fde4a94/answers-v1/answer-1.webp",
+        "width": 1000,
+        "height": 155,
+        "sha256": "8e3bf43be84d714349793c589315f45bb78c6618d9fd0350bdc0b9eb2fbae785"
+      },
+      {
+        "id": "2",
+        "label": "第2题",
+        "sourcePages": [
+          2
+        ],
+        "src": "exams/ebe53b4a2fde4a94/answers-v1/answer-2.webp",
+        "width": 1000,
+        "height": 114,
+        "sha256": "7d8e6563cf6cb85032d4af40c8dc0956c78487588773d25ae3df71356a7b77b4"
+      },
+      {
+        "id": "3",
+        "label": "第3题",
+        "sourcePages": [
+          2
+        ],
+        "src": "exams/ebe53b4a2fde4a94/answers-v1/answer-3.webp",
+        "width": 1000,
+        "height": 148,
+        "sha256": "b4729169acdfce5b2b92adb78907a765c2015785dbb206c70015233b45c72869"
+      },
+      {
+        "id": "4",
+        "label": "第4题",
+        "sourcePages": [
+          2
+        ],
+        "src": "exams/ebe53b4a2fde4a94/answers-v1/answer-4.webp",
+        "width": 1000,
+        "height": 112,
+        "sha256": "48a84e30dcc1d098149f10a98e2ee0d0541f2f98a16ba79563cee6392b32fc1d"
+      },
+      {
+        "id": "5",
+        "label": "第5题",
+        "sourcePages": [
+          2
+        ],
+        "src": "exams/ebe53b4a2fde4a94/answers-v1/answer-5.webp",
+        "width": 1000,
+        "height": 74,
+        "sha256": "a1f6d0c00d8cf85cec6d66a62f4bd7be13f33b74cd88906beaf017ba6f0ddf95"
+      },
+      {
+        "id": "6",
+        "label": "第6题",
+        "sourcePages": [
+          2
+        ],
+        "src": "exams/ebe53b4a2fde4a94/answers-v1/answer-6.webp",
+        "width": 1000,
+        "height": 155,
+        "sha256": "07740f02ef62a028bfd709acb3abb57165f258da6752ecc89a7462b4fe65ac6f"
+      },
+      {
+        "id": "7",
+        "label": "第7题",
+        "sourcePages": [
+          2
+        ],
+        "src": "exams/ebe53b4a2fde4a94/answers-v1/answer-7.webp",
+        "width": 1000,
+        "height": 115,
+        "sha256": "3f92dca61ed0f87d7d4e983b8b2f74610264a9f1c609c68f56b2271f0d2f2c1e"
+      },
+      {
+        "id": "8",
+        "label": "第8题",
+        "sourcePages": [
+          2
+        ],
+        "src": "exams/ebe53b4a2fde4a94/answers-v1/answer-8.webp",
+        "width": 1000,
+        "height": 154,
+        "sha256": "cfe155dc0c18153317e762344ce4389d641a561aee439284688f749ecb6eb946"
+      },
+      {
+        "id": "9",
+        "label": "第9题",
+        "sourcePages": [
+          2
+        ],
+        "src": "exams/ebe53b4a2fde4a94/answers-v1/answer-9.webp",
+        "width": 1000,
+        "height": 229,
+        "sha256": "d67cd569660cd036bdb2802b9caa9fd12823469d7ea11a62be2533cfc5943b35"
+      },
+      {
+        "id": "10",
+        "label": "第10题",
+        "sourcePages": [
+          3
+        ],
+        "src": "exams/ebe53b4a2fde4a94/answers-v1/answer-10.webp",
+        "width": 1000,
+        "height": 152,
+        "sha256": "89dffc152edbb4f5954cf80a561218a61a77e162e91a771c6971cb9a386e1dde"
+      },
+      {
+        "id": "11",
+        "label": "第11题",
+        "sourcePages": [
+          3
+        ],
+        "src": "exams/ebe53b4a2fde4a94/answers-v1/answer-11.webp",
+        "width": 1000,
+        "height": 189,
+        "sha256": "0cc167f456b801cb0706d877b98bcf518fae62af55e83b47d223089aec591b39"
+      },
+      {
+        "id": "12",
+        "label": "第12题",
+        "sourcePages": [
+          3
+        ],
+        "src": "exams/ebe53b4a2fde4a94/answers-v1/answer-12.webp",
+        "width": 1000,
+        "height": 235,
+        "sha256": "4a62a02028e3e5c9d3ec0f483f9e25e26a3cad3db6ba51f69d7733e9bc02996c"
+      },
+      {
+        "id": "13",
+        "label": "第13题",
+        "sourcePages": [
+          3
+        ],
+        "src": "exams/ebe53b4a2fde4a94/answers-v1/answer-13.webp",
+        "width": 1000,
+        "height": 444,
+        "sha256": "8d43ccf951fb250f5c804224f8755219317fa4b3570c8b784e7c43088b0e99c0"
+      },
+      {
+        "id": "14",
+        "label": "第14题",
+        "sourcePages": [
+          3
+        ],
+        "src": "exams/ebe53b4a2fde4a94/answers-v1/answer-14.webp",
+        "width": 1000,
+        "height": 181,
+        "sha256": "6258f402ad8db439d601cd4751a177ee37a8d43823bea2a1300affc5f7436f63"
+      },
+      {
+        "id": "15",
+        "label": "第15题",
+        "sourcePages": [
+          4
+        ],
+        "src": "exams/ebe53b4a2fde4a94/answers-v1/answer-15.webp",
+        "width": 1000,
+        "height": 255,
+        "sha256": "ee2dfc5ca7c47d268a891c038454bfff49a2a3f5673d2cf73cac46f978131e31"
+      }
+    ],
+    "answerSource": "https://www.cc98.org/topic/6751117"
+  },
+  "cacu_test/17-18微积分期末真题.pdf": {
+    "sha256": "43e249030341053e03470abd07f4aff325154a6d84e59afb30e42216cebce4ef",
+    "answersStart": 2,
+    "pages": [
+      {
+        "src": "exams/43e249030341053e/page-01.webp",
+        "width": 3200,
+        "height": 4526
+      },
+      {
+        "src": "exams/43e249030341053e/page-02.webp",
+        "width": 1191,
+        "height": 1684
+      },
+      {
+        "src": "exams/43e249030341053e/page-03.webp",
+        "width": 1191,
+        "height": 1684
+      },
+      {
+        "src": "exams/43e249030341053e/page-04.webp",
+        "width": 1191,
+        "height": 1684
+      }
+    ],
+    "answers": [
+      {
+        "id": "1",
+        "label": "第1题",
+        "sourcePages": [
+          2
+        ],
+        "src": "exams/43e249030341053e/answers-v1/answer-1.webp",
+        "width": 1002,
+        "height": 271,
+        "sha256": "f32b31c1905ed2473f3bcc14e9b3912ea4a39f42e61d5fb95818697962129022"
+      },
+      {
+        "id": "2",
+        "label": "第2题",
+        "sourcePages": [
+          2
+        ],
+        "src": "exams/43e249030341053e/answers-v1/answer-2.webp",
+        "width": 1000,
+        "height": 188,
+        "sha256": "722023fab92f40592e13eb126374f93f1ae2eb6cf7e71049eede96cce6d293f5"
+      },
+      {
+        "id": "3",
+        "label": "第3题",
+        "sourcePages": [
+          2
+        ],
+        "src": "exams/43e249030341053e/answers-v1/answer-3.webp",
+        "width": 1000,
+        "height": 115,
+        "sha256": "7ef646d9abdecf7a7d6f9ca4ce0d9f6a48e83e174ba06f9632c57ab424170fd2"
+      },
+      {
+        "id": "4",
+        "label": "第4题",
+        "sourcePages": [
+          2
+        ],
+        "src": "exams/43e249030341053e/answers-v1/answer-4.webp",
+        "width": 1000,
+        "height": 144,
+        "sha256": "68e7dbbea6f188e783a0e7a18689f346da450c76b4a9846e107e99a1e8dbe5eb"
+      },
+      {
+        "id": "5",
+        "label": "第5题",
+        "sourcePages": [
+          2
+        ],
+        "src": "exams/43e249030341053e/answers-v1/answer-5.webp",
+        "width": 1000,
+        "height": 231,
+        "sha256": "2a50546ad232e8fe3a1f34d0b5e2d84d6f9496e64eed42e09f522cfd643ea7ab"
+      },
+      {
+        "id": "6",
+        "label": "第6题",
+        "sourcePages": [
+          2
+        ],
+        "src": "exams/43e249030341053e/answers-v1/answer-6.webp",
+        "width": 1000,
+        "height": 192,
+        "sha256": "388e64e596e94ab3a07bed30cacb0fdff9a082d5f414c4404b31904683cab24e"
+      },
+      {
+        "id": "7",
+        "label": "第7题",
+        "sourcePages": [
+          2
+        ],
+        "src": "exams/43e249030341053e/answers-v1/answer-7.webp",
+        "width": 1000,
+        "height": 141,
+        "sha256": "ff70e2844335208d761015c578bab5914602a382ded5e25c3f81959f77c58de6"
+      },
+      {
+        "id": "8",
+        "label": "第8题",
+        "sourcePages": [
+          3
+        ],
+        "src": "exams/43e249030341053e/answers-v1/answer-8.webp",
+        "width": 1000,
+        "height": 110,
+        "sha256": "3cd2e5d5496e6ec3c974825f13791b74d25b48547dbe03ff2a8644ede648a839"
+      },
+      {
+        "id": "9",
+        "label": "第9题",
+        "sourcePages": [
+          3
+        ],
+        "src": "exams/43e249030341053e/answers-v1/answer-9.webp",
+        "width": 1000,
+        "height": 179,
+        "sha256": "685b15cbc3b37f67b2a84ae42b44fe0554fb286fb6d59a884f7dec66cb852462"
+      },
+      {
+        "id": "10",
+        "label": "第10题",
+        "sourcePages": [
+          3
+        ],
+        "src": "exams/43e249030341053e/answers-v1/answer-10.webp",
+        "width": 1000,
+        "height": 226,
+        "sha256": "ea3c916bb04b4620f61c4bda3b176f3571416c1fc6c6208734c33024020d2812"
+      },
+      {
+        "id": "11",
+        "label": "第11题",
+        "sourcePages": [
+          3
+        ],
+        "src": "exams/43e249030341053e/answers-v1/answer-11.webp",
+        "width": 1000,
+        "height": 220,
+        "sha256": "9e3c5342299b8c7f847fa23af510e27759a2eaa875faca20174065a3dd7ecd46"
+      },
+      {
+        "id": "12",
+        "label": "第12题",
+        "sourcePages": [
+          3
+        ],
+        "src": "exams/43e249030341053e/answers-v1/answer-12.webp",
+        "width": 1000,
+        "height": 190,
+        "sha256": "fc700beb762c260aedca2e1fffd51b4d4592a3a2c48be53c75f4702fd08e386b"
+      },
+      {
+        "id": "13",
+        "label": "第13题",
+        "sourcePages": [
+          3
+        ],
+        "src": "exams/43e249030341053e/answers-v1/answer-13.webp",
+        "width": 1000,
+        "height": 380,
+        "sha256": "d5af1df9e9a78795deb55b03d5ded0de378575ce04ddbdc3cff7c167ca975189"
+      },
+      {
+        "id": "14",
+        "label": "第14题",
+        "sourcePages": [
+          4
+        ],
+        "src": "exams/43e249030341053e/answers-v1/answer-14.webp",
+        "width": 1002,
+        "height": 430,
+        "sha256": "856fbecf3a8dfc535e10d21a8999ab3e87bef97bdb84c2ad73fb43ff36ec0b26"
+      }
+    ],
+    "answerSource": "https://www.cc98.org/topic/6751117"
+  },
+  "cacu_test/18-19微积分期末真题.pdf": {
+    "sha256": "67b5084acd91269b44fcb49ea696cfb3224f245f7598e6db75e959468d95cf11",
+    "answersStart": 2,
+    "pages": [
+      {
+        "src": "exams/67b5084acd91269b/page-01.webp",
+        "width": 3200,
+        "height": 4526
+      },
+      {
+        "src": "exams/67b5084acd91269b/page-02.webp",
+        "width": 1191,
+        "height": 1684
+      },
+      {
+        "src": "exams/67b5084acd91269b/page-03.webp",
+        "width": 1191,
+        "height": 1684
+      }
+    ],
+    "answers": [
+      {
+        "id": "1",
+        "label": "第1题",
+        "sourcePages": [
+          2
+        ],
+        "src": "exams/67b5084acd91269b/answers-v1/answer-1.webp",
+        "width": 1000,
+        "height": 152,
+        "sha256": "69a804f54cb94b6f2aff6ba7d5329f2e42abb63bd0bab5a50846a5eff84818f4"
+      },
+      {
+        "id": "2",
+        "label": "第2题",
+        "sourcePages": [
+          2
+        ],
+        "src": "exams/67b5084acd91269b/answers-v1/answer-2.webp",
+        "width": 1000,
+        "height": 185,
+        "sha256": "9e60b19c6c088698c3c9e7dd3e2cba0ae9389517d562d04a67d4757b8322f610"
+      },
+      {
+        "id": "3",
+        "label": "第3题",
+        "sourcePages": [
+          2
+        ],
+        "src": "exams/67b5084acd91269b/answers-v1/answer-3.webp",
+        "width": 1000,
+        "height": 116,
+        "sha256": "b696d58df2969f0a12c84d591491b64f0eca68c828c0faf1eb39347648daa07d"
+      },
+      {
+        "id": "4",
+        "label": "第4题",
+        "sourcePages": [
+          2
+        ],
+        "src": "exams/67b5084acd91269b/answers-v1/answer-4.webp",
+        "width": 1000,
+        "height": 115,
+        "sha256": "c3ad64ce9585046401b06a6ed483c07eb8ac8a0fc25191feecf8d565613b9b14"
+      },
+      {
+        "id": "5",
+        "label": "第5题",
+        "sourcePages": [
+          2
+        ],
+        "src": "exams/67b5084acd91269b/answers-v1/answer-5.webp",
+        "width": 1000,
+        "height": 113,
+        "sha256": "fba4b3cdd06f030ab62c8c0febdb4a45fedae3238f108a4016da131dd8485209"
+      },
+      {
+        "id": "6",
+        "label": "第6题",
+        "sourcePages": [
+          2
+        ],
+        "src": "exams/67b5084acd91269b/answers-v1/answer-6.webp",
+        "width": 1000,
+        "height": 181,
+        "sha256": "c2f03b59ca357a7c9b88f9b1e03913a13d0a4413ed1073be25d24fec2bc0acf9"
+      },
+      {
+        "id": "7",
+        "label": "第7题",
+        "sourcePages": [
+          2
+        ],
+        "src": "exams/67b5084acd91269b/answers-v1/answer-7.webp",
+        "width": 1000,
+        "height": 147,
+        "sha256": "a40b41b42094d98c5ea1af35636e1c74c9e2392aa72161358c33907393d85f78"
+      },
+      {
+        "id": "8",
+        "label": "第8题",
+        "sourcePages": [
+          2
+        ],
+        "src": "exams/67b5084acd91269b/answers-v1/answer-8.webp",
+        "width": 1000,
+        "height": 183,
+        "sha256": "e2eb98e48ae9e0abe4dbecc17827ecda268acf99a1a83cd3690183b8f39fd96d"
+      },
+      {
+        "id": "9",
+        "label": "第9题",
+        "sourcePages": [
+          3
+        ],
+        "src": "exams/67b5084acd91269b/answers-v1/answer-9.webp",
+        "width": 1000,
+        "height": 155,
+        "sha256": "f949d4de1315314aed4865b7debef36139de0415ca8e5f7227c7c2cbc1fcb289"
+      },
+      {
+        "id": "10",
+        "label": "第10题",
+        "sourcePages": [
+          3
+        ],
+        "src": "exams/67b5084acd91269b/answers-v1/answer-10.webp",
+        "width": 1000,
+        "height": 113,
+        "sha256": "bfe02a97cbae7f9f3abd689af0ac197b85d34048f7ba82494646768bf89c970d"
+      },
+      {
+        "id": "11",
+        "label": "第11题",
+        "sourcePages": [
+          3
+        ],
+        "src": "exams/67b5084acd91269b/answers-v1/answer-11.webp",
+        "width": 1000,
+        "height": 112,
+        "sha256": "844c251d6a9dc6754e8a70bb9fe4e22519dfe6a3c366a952249ab83f941019d4"
+      },
+      {
+        "id": "12",
+        "label": "第12题",
+        "sourcePages": [
+          3
+        ],
+        "src": "exams/67b5084acd91269b/answers-v1/answer-12.webp",
+        "width": 1000,
+        "height": 262,
+        "sha256": "29fb98435bb668ed41e5129325f5f3ae2e3d59b7d688c6c44d0adbf388d5408d"
+      },
+      {
+        "id": "13",
+        "label": "第13题",
+        "sourcePages": [
+          3
+        ],
+        "src": "exams/67b5084acd91269b/answers-v1/answer-13.webp",
+        "width": 1000,
+        "height": 233,
+        "sha256": "5697727722c283b6749d2265482a303f546ecdef838188c8ef10e69f254b7f04"
+      },
+      {
+        "id": "14",
+        "label": "第14题",
+        "sourcePages": [
+          3
+        ],
+        "src": "exams/67b5084acd91269b/answers-v1/answer-14.webp",
+        "width": 1000,
+        "height": 228,
+        "sha256": "bb582ff290e3419ca69a9b6c16c208f96e09b675201943f26953755dda003a3e"
+      }
+    ],
+    "answerSource": "https://www.cc98.org/topic/6751117"
+  },
+  "cacu_test/19-20微积分期末真题.pdf": {
+    "sha256": "87a3c72015a89ed029f6bc53fd893ce798d33915b68fe7653a5d4a13648da98f",
+    "answersStart": 2,
+    "pages": [
+      {
+        "src": "exams/87a3c72015a89ed0/page-01.webp",
+        "width": 3200,
+        "height": 4526
+      },
+      {
+        "src": "exams/87a3c72015a89ed0/page-02.webp",
+        "width": 1191,
+        "height": 1684
+      },
+      {
+        "src": "exams/87a3c72015a89ed0/page-03.webp",
+        "width": 1191,
+        "height": 1684
+      }
+    ],
+    "answers": [
+      {
+        "id": "1",
+        "label": "第1题",
+        "sourcePages": [
+          2
+        ],
+        "src": "exams/87a3c72015a89ed0/answers-v1/answer-1.webp",
+        "width": 1000,
+        "height": 185,
+        "sha256": "2575736933a1f91c06932be4b8d7e44bcbd914035d13d4b4dc53bd5fc6790a70"
+      },
+      {
+        "id": "2",
+        "label": "第2题",
+        "sourcePages": [
+          2
+        ],
+        "src": "exams/87a3c72015a89ed0/answers-v1/answer-2.webp",
+        "width": 1000,
+        "height": 113,
+        "sha256": "fce2525c3b1ade7dfa94c7341112d666a6703eb7d32026d44ab0507a21dac515"
+      },
+      {
+        "id": "3",
+        "label": "第3题",
+        "sourcePages": [
+          2
+        ],
+        "src": "exams/87a3c72015a89ed0/answers-v1/answer-3.webp",
+        "width": 1000,
+        "height": 109,
+        "sha256": "18bd0323ef9fd8039d2e41ae0af79ce7c73b8d4078885b399ef65f8bfd1cdcf6"
+      },
+      {
+        "id": "4",
+        "label": "第4题",
+        "sourcePages": [
+          2
+        ],
+        "src": "exams/87a3c72015a89ed0/answers-v1/answer-4.webp",
+        "width": 1000,
+        "height": 194,
+        "sha256": "4bb2241907064eaf21e99059eeee34cc25377dc4dfa0bfbc6db017540ca87aeb"
+      },
+      {
+        "id": "5",
+        "label": "第5题",
+        "sourcePages": [
+          2
+        ],
+        "src": "exams/87a3c72015a89ed0/answers-v1/answer-5.webp",
+        "width": 1000,
+        "height": 306,
+        "sha256": "a0b844d2d88e3cc74a1ac6c54f5aa0b2a6318556ec9364d65cedae88f54ede5c"
+      },
+      {
+        "id": "6",
+        "label": "第6题",
+        "sourcePages": [
+          2
+        ],
+        "src": "exams/87a3c72015a89ed0/answers-v1/answer-6.webp",
+        "width": 1000,
+        "height": 191,
+        "sha256": "7bd2b7d550ac4ebb203c240466de392d86dfc1389264fff9f1a18b4134263077"
+      },
+      {
+        "id": "7",
+        "label": "第7题",
+        "sourcePages": [
+          2
+        ],
+        "src": "exams/87a3c72015a89ed0/answers-v1/answer-7.webp",
+        "width": 1000,
+        "height": 150,
+        "sha256": "969c257a8e82a6cd4dd3b4fe3ce296134e9f42bfd1a849ce68bb221a9e9f9d99"
+      },
+      {
+        "id": "8",
+        "label": "第8题",
+        "sourcePages": [
+          3
+        ],
+        "src": "exams/87a3c72015a89ed0/answers-v1/answer-8.webp",
+        "width": 1000,
+        "height": 153,
+        "sha256": "26632317c7ecdd0cf1508269a4a8e11948d87d286134a9ea158a51e9195fd144"
+      },
+      {
+        "id": "9",
+        "label": "第9题",
+        "sourcePages": [
+          3
+        ],
+        "src": "exams/87a3c72015a89ed0/answers-v1/answer-9.webp",
+        "width": 1000,
+        "height": 118,
+        "sha256": "96be36312816511b3f529cccce818f3d02b7316b74c7f41b4f2709db3162c36e"
+      },
+      {
+        "id": "10",
+        "label": "第10题",
+        "sourcePages": [
+          3
+        ],
+        "src": "exams/87a3c72015a89ed0/answers-v1/answer-10.webp",
+        "width": 1000,
+        "height": 185,
+        "sha256": "8a6c1af9564f2798038a68f08ae9a49759b86af7de581cc17ee1fa23189cecac"
+      },
+      {
+        "id": "11",
+        "label": "第11题",
+        "sourcePages": [
+          3
+        ],
+        "src": "exams/87a3c72015a89ed0/answers-v1/answer-11.webp",
+        "width": 1000,
+        "height": 74,
+        "sha256": "97d5039453e6825ef452aee5eca239447f35890f8655c977537cfc614f38b102"
+      },
+      {
+        "id": "12",
+        "label": "第12题",
+        "sourcePages": [
+          3
+        ],
+        "src": "exams/87a3c72015a89ed0/answers-v1/answer-12.webp",
+        "width": 1000,
+        "height": 235,
+        "sha256": "a281c0ccdc0f51d48d023b200c9fbc4e15ca611ab8f1a2d2dce6a0005e5455ef"
+      },
+      {
+        "id": "13",
+        "label": "第13题",
+        "sourcePages": [
+          3
+        ],
+        "src": "exams/87a3c72015a89ed0/answers-v1/answer-13.webp",
+        "width": 1000,
+        "height": 115,
+        "sha256": "a6802acb380b474a507bd85e2590eccad2d56e37cdf58dee39f6a65aabf33d9d"
+      },
+      {
+        "id": "14",
+        "label": "第14题",
+        "sourcePages": [
+          3
+        ],
+        "src": "exams/87a3c72015a89ed0/answers-v1/answer-14.webp",
+        "width": 1000,
+        "height": 293,
+        "sha256": "91af07b713795f16d6104f6c4bf9a8d122735348f308e851f238332086a0751f"
+      }
+    ],
+    "answerSource": "https://www.cc98.org/topic/6751117"
+  },
+  "cacu_test/20-21微积分期末真题.pdf": {
+    "sha256": "1bd1a5f03feff44185d11e6f30d7fd27baf5b74afd88af66e5ae387ebf62f037",
+    "answersStart": 2,
+    "pages": [
+      {
+        "src": "exams/1bd1a5f03feff441/page-01.webp",
+        "width": 3200,
+        "height": 4526
+      },
+      {
+        "src": "exams/1bd1a5f03feff441/page-02.webp",
+        "width": 1191,
+        "height": 1684
+      },
+      {
+        "src": "exams/1bd1a5f03feff441/page-03.webp",
+        "width": 1191,
+        "height": 1684
+      }
+    ],
+    "answers": [
+      {
+        "id": "1",
+        "label": "第1题",
+        "sourcePages": [
+          2
+        ],
+        "src": "exams/1bd1a5f03feff441/answers-v1/answer-1.webp",
+        "width": 1000,
+        "height": 147,
+        "sha256": "da02b5883277df3674a152a9b552da59d6f235e56b6207e926101c954e51a7ba"
+      },
+      {
+        "id": "2",
+        "label": "第2题",
+        "sourcePages": [
+          2
+        ],
+        "src": "exams/1bd1a5f03feff441/answers-v1/answer-2.webp",
+        "width": 1000,
+        "height": 112,
+        "sha256": "0e1056cad5f1007e00cfbeb89263fe53bdb7ebc1d2a01979279d78ac61a1dc03"
+      },
+      {
+        "id": "3",
+        "label": "第3题",
+        "sourcePages": [
+          2
+        ],
+        "src": "exams/1bd1a5f03feff441/answers-v1/answer-3.webp",
+        "width": 1000,
+        "height": 110,
+        "sha256": "9187ce0df4bd8cea7a525deef17201a4f0ce66fba1c3c0476a1bb14e55820b04"
+      },
+      {
+        "id": "4",
+        "label": "第4题",
+        "sourcePages": [
+          2
+        ],
+        "src": "exams/1bd1a5f03feff441/answers-v1/answer-4.webp",
+        "width": 1000,
+        "height": 238,
+        "sha256": "cb623052869a9cda19b49b2c91d886fbbc4910744c446c601a5702682a58a348"
+      },
+      {
+        "id": "5",
+        "label": "第5题",
+        "sourcePages": [
+          2
+        ],
+        "src": "exams/1bd1a5f03feff441/answers-v1/answer-5.webp",
+        "width": 1000,
+        "height": 155,
+        "sha256": "e09ebc485653edb8b3aaa39b41dc22a22778b033f099bd72e807f92264fa31ec"
+      },
+      {
+        "id": "6",
+        "label": "第6题",
+        "sourcePages": [
+          2
+        ],
+        "src": "exams/1bd1a5f03feff441/answers-v1/answer-6.webp",
+        "width": 1000,
+        "height": 154,
+        "sha256": "f63a98acc155e6ec8a0082f7c9eaf8e0127f09b6ebdd3023afec367b9a04401e"
+      },
+      {
+        "id": "7",
+        "label": "第7题",
+        "sourcePages": [
+          2
+        ],
+        "src": "exams/1bd1a5f03feff441/answers-v1/answer-7.webp",
+        "width": 1000,
+        "height": 220,
+        "sha256": "f040cc850044be54cc6f25548409a9d548e91df4d335996b617c622dae8e10da"
+      },
+      {
+        "id": "8",
+        "label": "第8题",
+        "sourcePages": [
+          3
+        ],
+        "src": "exams/1bd1a5f03feff441/answers-v1/answer-8.webp",
+        "width": 1000,
+        "height": 182,
+        "sha256": "a8b736f1e700e8cf8539239e12331fd6d25ec4f429ccddbcda1094d91e800c86"
+      },
+      {
+        "id": "9",
+        "label": "第9题",
+        "sourcePages": [
+          3
+        ],
+        "src": "exams/1bd1a5f03feff441/answers-v1/answer-9.webp",
+        "width": 1000,
+        "height": 232,
+        "sha256": "db70b41ccbc108c195a193be30a29e36647fddd407cc3507e515371f8ea7537f"
+      },
+      {
+        "id": "10",
+        "label": "第10题",
+        "sourcePages": [
+          3
+        ],
+        "src": "exams/1bd1a5f03feff441/answers-v1/answer-10.webp",
+        "width": 1000,
+        "height": 157,
+        "sha256": "b4ab64872feb2bf90a44a4435fe2209b56bf764b1831a2ace72555ae717164f1"
+      },
+      {
+        "id": "11",
+        "label": "第11题",
+        "sourcePages": [
+          3
+        ],
+        "src": "exams/1bd1a5f03feff441/answers-v1/answer-11.webp",
+        "width": 1000,
+        "height": 298,
+        "sha256": "0bb4e9cb499f73e8548d7caeca3a92b7bff99aebe4f0b27f58adedf9bc1d6336"
+      },
+      {
+        "id": "12",
+        "label": "第12题",
+        "sourcePages": [
+          3
+        ],
+        "src": "exams/1bd1a5f03feff441/answers-v1/answer-12.webp",
+        "width": 1000,
+        "height": 256,
+        "sha256": "0cda5102da8700d2d593f71dedea0a3149f8fb598a38f25e64495b415acd319a"
+      }
+    ],
+    "answerSource": "https://www.cc98.org/topic/6751117"
+  },
+  "cacu_test/21-22微积分期末真题.pdf": {
+    "sha256": "00edce57270a289d20290e03f2b1b83320300293004695afc781a7ca4b966492",
+    "answersStart": 2,
+    "pages": [
+      {
+        "src": "exams/00edce57270a289d/page-01.webp",
+        "width": 3200,
+        "height": 4526
+      },
+      {
+        "src": "exams/00edce57270a289d/page-02.webp",
+        "width": 1191,
+        "height": 1684
+      },
+      {
+        "src": "exams/00edce57270a289d/page-03.webp",
+        "width": 1191,
+        "height": 1684
+      }
+    ],
+    "answers": [
+      {
+        "id": "1",
+        "label": "第1题",
+        "sourcePages": [
+          2
+        ],
+        "src": "exams/00edce57270a289d/answers-v1/answer-1.webp",
+        "width": 1000,
+        "height": 75,
+        "sha256": "5b196bac6aabeb3be979e19c33c4c42f8c3da80861874ef7da92a195434bfd59"
+      },
+      {
+        "id": "2",
+        "label": "第2题",
+        "sourcePages": [
+          2
+        ],
+        "src": "exams/00edce57270a289d/answers-v1/answer-2.webp",
+        "width": 1000,
+        "height": 113,
+        "sha256": "adda265fef2a49dbefc4de929dd82640b2fcd385bb2c5fc5dde0ff4dcb3c321f"
+      },
+      {
+        "id": "3",
+        "label": "第3题",
+        "sourcePages": [
+          2
+        ],
+        "src": "exams/00edce57270a289d/answers-v1/answer-3.webp",
+        "width": 1000,
+        "height": 147,
+        "sha256": "9e2a9bb217d51edb1cb32192e73e69a190586c9ae71dc9c294cc90222e3a425a"
+      },
+      {
+        "id": "4",
+        "label": "第4题",
+        "sourcePages": [
+          2
+        ],
+        "src": "exams/00edce57270a289d/answers-v1/answer-4.webp",
+        "width": 1000,
+        "height": 189,
+        "sha256": "a52c42993594c78a2efd502558ee501dce52f15aa5c93fa7c180f7acc3a56678"
+      },
+      {
+        "id": "5",
+        "label": "第5题",
+        "sourcePages": [
+          2
+        ],
+        "src": "exams/00edce57270a289d/answers-v1/answer-5.webp",
+        "width": 1000,
+        "height": 116,
+        "sha256": "13fd24a8b91943ca63bc1350281f6393902bf2225ac6c0abd1f7ecce82171038"
+      },
+      {
+        "id": "6",
+        "label": "第6题",
+        "sourcePages": [
+          2
+        ],
+        "src": "exams/00edce57270a289d/answers-v1/answer-6.webp",
+        "width": 1000,
+        "height": 149,
+        "sha256": "0b0f0a4d1686d1f3cb2ac249aba02811b05d679e211eebcf92d59b75cb5c6226"
+      },
+      {
+        "id": "7",
+        "label": "第7题",
+        "sourcePages": [
+          2
+        ],
+        "src": "exams/00edce57270a289d/answers-v1/answer-7.webp",
+        "width": 1000,
+        "height": 180,
+        "sha256": "597b4d4bf1ed15cb42334c8f6bc9419129c5fedc3d10ee5c17588f3bfe9aa3c9"
+      },
+      {
+        "id": "8",
+        "label": "第8题",
+        "sourcePages": [
+          2
+        ],
+        "src": "exams/00edce57270a289d/answers-v1/answer-8.webp",
+        "width": 1000,
+        "height": 155,
+        "sha256": "bdb1b40a9bbf8ad4efa4e768105ab5340a9ce12d050807a181cd8d754d8ce6a9"
+      },
+      {
+        "id": "9",
+        "label": "第9题",
+        "sourcePages": [
+          3
+        ],
+        "src": "exams/00edce57270a289d/answers-v1/answer-9.webp",
+        "width": 1000,
+        "height": 225,
+        "sha256": "68e945ad6d12bd759c03190b26288b7233d8d5a3f6f60ec22c159105c01e5ab8"
+      },
+      {
+        "id": "10",
+        "label": "第10题",
+        "sourcePages": [
+          3
+        ],
+        "src": "exams/00edce57270a289d/answers-v1/answer-10.webp",
+        "width": 1000,
+        "height": 144,
+        "sha256": "c94261fbe2bba8873475b2af4ff6140fdd5ac51d826a2387e01699a5ad36223f"
+      },
+      {
+        "id": "11",
+        "label": "第11题",
+        "sourcePages": [
+          3
+        ],
+        "src": "exams/00edce57270a289d/answers-v1/answer-11.webp",
+        "width": 1000,
+        "height": 297,
+        "sha256": "54e4815e1cab524e959dd8316c02d7a796513fa5d3524a68238ba3e75b3e5b9b"
+      },
+      {
+        "id": "12",
+        "label": "第12题",
+        "sourcePages": [
+          3
+        ],
+        "src": "exams/00edce57270a289d/answers-v1/answer-12.webp",
+        "width": 1000,
+        "height": 233,
+        "sha256": "ae1d04ed1d9b9591f81bdf916caa2293ef2a16a63fd45bf8a52845cc0620475b"
+      }
+    ],
+    "answerSource": "https://www.cc98.org/topic/6751117"
+  },
+  "cacu_test/22-23微积分期末真题.pdf": {
+    "sha256": "ac9127c64e16d044f2976e68fc72ae8e75bd1bf4a35362c6389f4d5d3fe79dc0",
+    "answersStart": 2,
+    "pages": [
+      {
+        "src": "exams/ac9127c64e16d044/page-01.webp",
+        "width": 3200,
+        "height": 4526
+      },
+      {
+        "src": "exams/ac9127c64e16d044/page-02.webp",
+        "width": 1191,
+        "height": 1684
+      },
+      {
+        "src": "exams/ac9127c64e16d044/page-03.webp",
+        "width": 1191,
+        "height": 1684
+      }
+    ],
+    "answers": [
+      {
+        "id": "1",
+        "label": "第1题",
+        "sourcePages": [
+          2
+        ],
+        "src": "exams/ac9127c64e16d044/answers-v1/answer-1.webp",
+        "width": 1000,
+        "height": 187,
+        "sha256": "5d8c93c8e8ca567377014b3851bbd926cb720ff8a2152cbe81c2bc16c4a154f9"
+      },
+      {
+        "id": "2",
+        "label": "第2题",
+        "sourcePages": [
+          2
+        ],
+        "src": "exams/ac9127c64e16d044/answers-v1/answer-2.webp",
+        "width": 1000,
+        "height": 185,
+        "sha256": "d5bf730f53cb638c50d5c8aca70bb462a5d63bc42a8f3acbcce7d69d15e6b97b"
+      },
+      {
+        "id": "3",
+        "label": "第3题",
+        "sourcePages": [
+          2
+        ],
+        "src": "exams/ac9127c64e16d044/answers-v1/answer-3.webp",
+        "width": 1000,
+        "height": 220,
+        "sha256": "b17a36d64df38da788838ce2f70ee808a6608f4859ad15ff0e3836ad0df0b34c"
+      },
+      {
+        "id": "4",
+        "label": "第4题",
+        "sourcePages": [
+          2
+        ],
+        "src": "exams/ac9127c64e16d044/answers-v1/answer-4.webp",
+        "width": 1000,
+        "height": 346,
+        "sha256": "8e18218c3663a9a130e390732a6760fbe0f5b2d485ae7feaf91a3471556c35e8"
+      },
+      {
+        "id": "5",
+        "label": "第5题",
+        "sourcePages": [
+          2
+        ],
+        "src": "exams/ac9127c64e16d044/answers-v1/answer-5.webp",
+        "width": 1000,
+        "height": 156,
+        "sha256": "12f090dd4b3b5ae08def889f7dbb0ff2adc5156584f5d6d54f4a712bafafb6ba"
+      },
+      {
+        "id": "6",
+        "label": "第6题",
+        "sourcePages": [
+          2
+        ],
+        "src": "exams/ac9127c64e16d044/answers-v1/answer-6.webp",
+        "width": 1000,
+        "height": 192,
+        "sha256": "500fc7468375184f863e8230a169e143232791e240a794717230c2b0e8b47a8c"
+      },
+      {
+        "id": "7",
+        "label": "第7题",
+        "sourcePages": [
+          3
+        ],
+        "src": "exams/ac9127c64e16d044/answers-v1/answer-7.webp",
+        "width": 1000,
+        "height": 117,
+        "sha256": "91a63e7daa9d644437a255a42317a02b7b2c2573407dccd848adf6c02d68be91"
+      },
+      {
+        "id": "8",
+        "label": "第8题",
+        "sourcePages": [
+          3
+        ],
+        "src": "exams/ac9127c64e16d044/answers-v1/answer-8.webp",
+        "width": 1000,
+        "height": 193,
+        "sha256": "6e6cc6ff93a422755ed7c37c6ab92dbeb84b66efa7f6c7535aaadebf06203fe5"
+      },
+      {
+        "id": "9",
+        "label": "第9题",
+        "sourcePages": [
+          3
+        ],
+        "src": "exams/ac9127c64e16d044/answers-v1/answer-9.webp",
+        "width": 1000,
+        "height": 299,
+        "sha256": "f9df69fa70e04387b45599e83f88020a3c3146e022a4690efebb4b212112d66c"
+      },
+      {
+        "id": "10",
+        "label": "第10题",
+        "sourcePages": [
+          3
+        ],
+        "src": "exams/ac9127c64e16d044/answers-v1/answer-10.webp",
+        "width": 1000,
+        "height": 234,
+        "sha256": "5ed92b8dbb7e0b82ec8abe475cdbbfabe314c366bc044278bb43ed82332ca885"
+      },
+      {
+        "id": "11",
+        "label": "第11题",
+        "sourcePages": [
+          3
+        ],
+        "src": "exams/ac9127c64e16d044/answers-v1/answer-11.webp",
+        "width": 1000,
+        "height": 196,
+        "sha256": "b72d0cb2ebb548bacca139dafa682a96014e7bb8a5633c8d94146a3116073254"
+      },
+      {
+        "id": "12",
+        "label": "第12题",
+        "sourcePages": [
+          3
+        ],
+        "src": "exams/ac9127c64e16d044/answers-v1/answer-12.webp",
+        "width": 1000,
+        "height": 314,
+        "sha256": "37dab4d20dc822f0ea91c17ccfd0dffce3337359e0aff486ad2f3fca4b3eaf3a"
+      }
+    ],
+    "answerSource": "https://www.cc98.org/topic/6751117"
+  },
   "cacu_test/22-23微积分模拟.pdf": {
     "sha256": "fbe4ad413a83c4183ce2e75b13424d0166168b3fd95ec6475b921d615e8a3b1a",
     "answersStart": 5,
@@ -182,6 +1383,205 @@
       }
     ],
     "answerSource": "https://easoncyy.github.io/posts/20261102-calculus-midterm-mock-2022-2023/"
+  },
+  "cacu_test/23-24微积分期末真题.pdf": {
+    "sha256": "b71c8687e1333246e012d745e94b2b4728f27eb5cdccf0779b79fc4a573b2d94",
+    "answersStart": 3,
+    "pages": [
+      {
+        "src": "exams/b71c8687e1333246/page-01.webp",
+        "width": 3200,
+        "height": 4526
+      },
+      {
+        "src": "exams/b71c8687e1333246/page-02.webp",
+        "width": 3200,
+        "height": 4526
+      },
+      {
+        "src": "exams/b71c8687e1333246/page-03.webp",
+        "width": 1191,
+        "height": 1684
+      },
+      {
+        "src": "exams/b71c8687e1333246/page-04.webp",
+        "width": 1191,
+        "height": 1684
+      },
+      {
+        "src": "exams/b71c8687e1333246/page-05.webp",
+        "width": 1191,
+        "height": 1684
+      }
+    ],
+    "answers": [
+      {
+        "id": "1",
+        "label": "第1题",
+        "sourcePages": [
+          3
+        ],
+        "src": "exams/b71c8687e1333246/answers-v1/answer-1.webp",
+        "width": 1000,
+        "height": 153,
+        "sha256": "098270d729e27aee1713da88309c0bf9cec66fdd510de18935c1e9728d20ee02"
+      },
+      {
+        "id": "2",
+        "label": "第2题",
+        "sourcePages": [
+          3
+        ],
+        "src": "exams/b71c8687e1333246/answers-v1/answer-2.webp",
+        "width": 1000,
+        "height": 146,
+        "sha256": "2c1d134a7a4317e26c55a7d7dbadc1d9268d34963de7ae12b0a73b4c62a03ecf"
+      },
+      {
+        "id": "3",
+        "label": "第3题",
+        "sourcePages": [
+          3
+        ],
+        "src": "exams/b71c8687e1333246/answers-v1/answer-3.webp",
+        "width": 1002,
+        "height": 222,
+        "sha256": "9a3622b4e6f8fe84dd08a32408dc06ec5d66432dfc3707b10aa088f2b17e75b5"
+      },
+      {
+        "id": "4",
+        "label": "第4题",
+        "sourcePages": [
+          3
+        ],
+        "src": "exams/b71c8687e1333246/answers-v1/answer-4.webp",
+        "width": 1000,
+        "height": 190,
+        "sha256": "e193e4a9246e39a57ecdddc50e093c92e03d5ad766e22e12bd61ff19b9bea56e"
+      },
+      {
+        "id": "5",
+        "label": "第5题",
+        "sourcePages": [
+          3
+        ],
+        "src": "exams/b71c8687e1333246/answers-v1/answer-5.webp",
+        "width": 1000,
+        "height": 116,
+        "sha256": "ee7661e64b2a7b5a5bbda88ad6d974b2e9d9d47f2b4070139ef0ce1c6590246e"
+      },
+      {
+        "id": "6",
+        "label": "第6题",
+        "sourcePages": [
+          3
+        ],
+        "src": "exams/b71c8687e1333246/answers-v1/answer-6.webp",
+        "width": 1000,
+        "height": 114,
+        "sha256": "43acb1f70d97c12330e9c2f63bea58dc674a4c8049da30d357872e472def5fc3"
+      },
+      {
+        "id": "7",
+        "label": "第7题",
+        "sourcePages": [
+          3
+        ],
+        "src": "exams/b71c8687e1333246/answers-v1/answer-7.webp",
+        "width": 1000,
+        "height": 184,
+        "sha256": "78aaff495a09d1e747a51b0f44f2f8073117bdf636e31e3f29ec198219bc2838"
+      },
+      {
+        "id": "8",
+        "label": "第8题",
+        "sourcePages": [
+          3
+        ],
+        "src": "exams/b71c8687e1333246/answers-v1/answer-8.webp",
+        "width": 1000,
+        "height": 156,
+        "sha256": "c2809f93f111530d80ab7624c43d613f7fe004e7ca5f300485bc3fdc3dc00b54"
+      },
+      {
+        "id": "9",
+        "label": "第9题",
+        "sourcePages": [
+          4
+        ],
+        "src": "exams/b71c8687e1333246/answers-v1/answer-9.webp",
+        "width": 1000,
+        "height": 184,
+        "sha256": "c9955002082f1480ebf5600dee8396bf43c7bb2c3ae1621d9fb70cf482894596"
+      },
+      {
+        "id": "10",
+        "label": "第10题",
+        "sourcePages": [
+          4
+        ],
+        "src": "exams/b71c8687e1333246/answers-v1/answer-10.webp",
+        "width": 1000,
+        "height": 189,
+        "sha256": "cd88d0fe12b5703955e8891f9610b644fd26172fbc41af24a7f16786494ed04b"
+      },
+      {
+        "id": "11",
+        "label": "第11题",
+        "sourcePages": [
+          4
+        ],
+        "src": "exams/b71c8687e1333246/answers-v1/answer-11.webp",
+        "width": 1000,
+        "height": 220,
+        "sha256": "97f66a6d12d5396337c3728fe1bb9ae4fd757cd698af03965e45526d03ae78c7"
+      },
+      {
+        "id": "12",
+        "label": "第12题",
+        "sourcePages": [
+          4
+        ],
+        "src": "exams/b71c8687e1333246/answers-v1/answer-12.webp",
+        "width": 1000,
+        "height": 367,
+        "sha256": "1451da709cb5a6839377c84923f666ac40044c27025fc02452078cf501de4837"
+      },
+      {
+        "id": "13",
+        "label": "第13题",
+        "sourcePages": [
+          4
+        ],
+        "src": "exams/b71c8687e1333246/answers-v1/answer-13.webp",
+        "width": 1000,
+        "height": 236,
+        "sha256": "54d5f4668ad75a156a759afe6ae3e7c7cfa36777fcd06a3950c32af1cb7fe141"
+      },
+      {
+        "id": "14",
+        "label": "第14题",
+        "sourcePages": [
+          5
+        ],
+        "src": "exams/b71c8687e1333246/answers-v1/answer-14.webp",
+        "width": 1000,
+        "height": 455,
+        "sha256": "90e0c3198e2d79b6edd8f0a4135be36b2fec7ad91fe33e050207d3a59da934a6"
+      },
+      {
+        "id": "15",
+        "label": "第15题",
+        "sourcePages": [
+          5
+        ],
+        "src": "exams/b71c8687e1333246/answers-v1/answer-15.webp",
+        "width": 1000,
+        "height": 527,
+        "sha256": "1127d5681ab62e2f6cb203ea0d6352ee0d8b7798088d868f00bc3792010aa4dd"
+      }
+    ],
+    "answerSource": "https://www.cc98.org/topic/6751117"
   },
   "cacu_test/23-24微积分模拟.pdf": {
     "sha256": "eb0d568706cfdc8c3e65064b28e6d47bb28f13a1584ecd9f13f3f601229eddd9",
@@ -384,6 +1784,205 @@
     ],
     "answerSource": "https://easoncyy.github.io/posts/20261102-calculus-midterm-mock-2023-2024/"
   },
+  "cacu_test/24-25微积分期末真题.pdf": {
+    "sha256": "29ed9195d22dd877eab8ae532cacd0a43e1e4fa6922587f2c65b31ee1c41c31d",
+    "answersStart": 3,
+    "pages": [
+      {
+        "src": "exams/29ed9195d22dd877/page-01.webp",
+        "width": 3200,
+        "height": 4526
+      },
+      {
+        "src": "exams/29ed9195d22dd877/page-02.webp",
+        "width": 3200,
+        "height": 4526
+      },
+      {
+        "src": "exams/29ed9195d22dd877/page-03.webp",
+        "width": 1191,
+        "height": 1684
+      },
+      {
+        "src": "exams/29ed9195d22dd877/page-04.webp",
+        "width": 1191,
+        "height": 1684
+      },
+      {
+        "src": "exams/29ed9195d22dd877/page-05.webp",
+        "width": 1191,
+        "height": 1684
+      }
+    ],
+    "answers": [
+      {
+        "id": "1",
+        "label": "第1题",
+        "sourcePages": [
+          3
+        ],
+        "src": "exams/29ed9195d22dd877/answers-v1/answer-1.webp",
+        "width": 1000,
+        "height": 149,
+        "sha256": "f4d96156f9be74b26c40e1d3ceab378706e018faffe3eb4beb03815dcbe298e8"
+      },
+      {
+        "id": "2",
+        "label": "第2题",
+        "sourcePages": [
+          3
+        ],
+        "src": "exams/29ed9195d22dd877/answers-v1/answer-2.webp",
+        "width": 1000,
+        "height": 109,
+        "sha256": "0f9364902e33d318146d19f526aa68d1dd26600c131f55a739f3b62804eeb6d2"
+      },
+      {
+        "id": "3",
+        "label": "第3题",
+        "sourcePages": [
+          3
+        ],
+        "src": "exams/29ed9195d22dd877/answers-v1/answer-3.webp",
+        "width": 1000,
+        "height": 181,
+        "sha256": "9368340f1b4b51c313b9d226949828a1430926c57dc1b1eb132e6c7f7514935f"
+      },
+      {
+        "id": "4",
+        "label": "第4题",
+        "sourcePages": [
+          3
+        ],
+        "src": "exams/29ed9195d22dd877/answers-v1/answer-4.webp",
+        "width": 1000,
+        "height": 154,
+        "sha256": "6a0de50b2f31c215afeced2af2c3985e9cc405e4c521cdf64fc4b8df94ee6101"
+      },
+      {
+        "id": "5",
+        "label": "第5题",
+        "sourcePages": [
+          3
+        ],
+        "src": "exams/29ed9195d22dd877/answers-v1/answer-5.webp",
+        "width": 1000,
+        "height": 116,
+        "sha256": "1796aa3dbaf90caf1e3629e8457758e2101ef0b4a7db634114396e4b34e5c7bf"
+      },
+      {
+        "id": "6",
+        "label": "第6题",
+        "sourcePages": [
+          3
+        ],
+        "src": "exams/29ed9195d22dd877/answers-v1/answer-6.webp",
+        "width": 1000,
+        "height": 75,
+        "sha256": "ffd64ad4afa78f25d11996206d231c40cc38aaaebaa9d8f606a135373a85d6ae"
+      },
+      {
+        "id": "7",
+        "label": "第7题",
+        "sourcePages": [
+          3
+        ],
+        "src": "exams/29ed9195d22dd877/answers-v1/answer-7.webp",
+        "width": 1000,
+        "height": 178,
+        "sha256": "6578004e7b6f0b9cd1a0ef2a55a8c1c4674bc3d11345fb4972df51bb48c27f26"
+      },
+      {
+        "id": "8",
+        "label": "第8题",
+        "sourcePages": [
+          3
+        ],
+        "src": "exams/29ed9195d22dd877/answers-v1/answer-8.webp",
+        "width": 1000,
+        "height": 156,
+        "sha256": "b8650a3c465cf48ba905d58356d268ff283cabca872027fb428d357b60720d91"
+      },
+      {
+        "id": "9",
+        "label": "第9题",
+        "sourcePages": [
+          3
+        ],
+        "src": "exams/29ed9195d22dd877/answers-v1/answer-9.webp",
+        "width": 1000,
+        "height": 153,
+        "sha256": "c5b56eadb1565fdf1a90b6691a9a370fd40ba714f4c30a2b9e90bfabc7e8b0ee"
+      },
+      {
+        "id": "10",
+        "label": "第10题",
+        "sourcePages": [
+          4
+        ],
+        "src": "exams/29ed9195d22dd877/answers-v1/answer-10.webp",
+        "width": 1000,
+        "height": 149,
+        "sha256": "e7e567bfed7dbd209b6e27104f04c34f9816ba5c2703aca74bdbbeb12a841f15"
+      },
+      {
+        "id": "11",
+        "label": "第11题",
+        "sourcePages": [
+          4
+        ],
+        "src": "exams/29ed9195d22dd877/answers-v1/answer-11.webp",
+        "width": 1000,
+        "height": 184,
+        "sha256": "7942005fe376936643e14c08809a1d57526be15cf120f681361f152362a1327a"
+      },
+      {
+        "id": "12",
+        "label": "第12题",
+        "sourcePages": [
+          4
+        ],
+        "src": "exams/29ed9195d22dd877/answers-v1/answer-12.webp",
+        "width": 1000,
+        "height": 197,
+        "sha256": "a1a89638045b2df351cb85505e1276873179347e4b0c0f04698be632261159d1"
+      },
+      {
+        "id": "13",
+        "label": "第13题",
+        "sourcePages": [
+          4
+        ],
+        "src": "exams/29ed9195d22dd877/answers-v1/answer-13.webp",
+        "width": 1000,
+        "height": 231,
+        "sha256": "443f2f086b084349189c9d9f94e6af3b79ec948a9c398733d44a58cab45c2b18"
+      },
+      {
+        "id": "14",
+        "label": "第14题",
+        "sourcePages": [
+          4
+        ],
+        "src": "exams/29ed9195d22dd877/answers-v1/answer-14.webp",
+        "width": 1000,
+        "height": 426,
+        "sha256": "fc156ac90c6c6f099eb661b914aa876e5d12026af1f746f57b60907815e6fa3e"
+      },
+      {
+        "id": "15",
+        "label": "第15题",
+        "sourcePages": [
+          5
+        ],
+        "src": "exams/29ed9195d22dd877/answers-v1/answer-15.webp",
+        "width": 1002,
+        "height": 878,
+        "sha256": "ae77301eaa8b5246e8bcdfc4919b3bdef332566340d1eb007f0d2cf4e38979b9"
+      }
+    ],
+    "answerSource": "https://www.cc98.org/topic/6751117"
+  },
   "cacu_test/24-25微积分模拟.pdf": {
     "sha256": "6d1bd564fdcdc7f60708f8c5a11d625434c1b75034f31187a1818931da820440",
     "answersStart": 5,
@@ -584,6 +2183,200 @@
       }
     ],
     "answerSource": "https://easoncyy.github.io/posts/20261102-calculus-midterm-mock-2024-2025/"
+  },
+  "cacu_test/25-26微积分期末真题.pdf": {
+    "sha256": "e1d40f56b6910e7f900005f6686967eb6de167ff20339f6fe8c422d53e062103",
+    "answersStart": 2,
+    "pages": [
+      {
+        "src": "exams/e1d40f56b6910e7f/page-01.webp",
+        "width": 3200,
+        "height": 4526
+      },
+      {
+        "src": "exams/e1d40f56b6910e7f/page-02.webp",
+        "width": 1191,
+        "height": 1684
+      },
+      {
+        "src": "exams/e1d40f56b6910e7f/page-03.webp",
+        "width": 1191,
+        "height": 1684
+      },
+      {
+        "src": "exams/e1d40f56b6910e7f/page-04.webp",
+        "width": 1191,
+        "height": 1684
+      }
+    ],
+    "answers": [
+      {
+        "id": "1",
+        "label": "第1题",
+        "sourcePages": [
+          2
+        ],
+        "src": "exams/e1d40f56b6910e7f/answers-v1/answer-1.webp",
+        "width": 1000,
+        "height": 184,
+        "sha256": "739585575efb89f2b78415b2b4ac0f4f5335653bfdb1f6dbb6a0d707c8799431"
+      },
+      {
+        "id": "2",
+        "label": "第2题",
+        "sourcePages": [
+          2
+        ],
+        "src": "exams/e1d40f56b6910e7f/answers-v1/answer-2.webp",
+        "width": 1000,
+        "height": 146,
+        "sha256": "126daa17acbb997ebac0ea23e45280a4eb405a3edfa17b810071e41c5cd33665"
+      },
+      {
+        "id": "3",
+        "label": "第3题",
+        "sourcePages": [
+          2
+        ],
+        "src": "exams/e1d40f56b6910e7f/answers-v1/answer-3.webp",
+        "width": 1000,
+        "height": 146,
+        "sha256": "1b75ef29a5611f37640e4ebbddc8f9f31bedcc75b6be503f7f2e261ef7e603d1"
+      },
+      {
+        "id": "4",
+        "label": "第4题",
+        "sourcePages": [
+          2
+        ],
+        "src": "exams/e1d40f56b6910e7f/answers-v1/answer-4.webp",
+        "width": 1000,
+        "height": 191,
+        "sha256": "9d5fe042421046c8f2144453d17601cf9d02d9ac5b2efc58bc9ce4c184193bd0"
+      },
+      {
+        "id": "5",
+        "label": "第5题",
+        "sourcePages": [
+          2
+        ],
+        "src": "exams/e1d40f56b6910e7f/answers-v1/answer-5.webp",
+        "width": 1000,
+        "height": 185,
+        "sha256": "2eca012f0fdaedd8c5395a57a424142cb918aa9428bdd0a23dfd350d9ea4b2a8"
+      },
+      {
+        "id": "6",
+        "label": "第6题",
+        "sourcePages": [
+          2
+        ],
+        "src": "exams/e1d40f56b6910e7f/answers-v1/answer-6.webp",
+        "width": 1000,
+        "height": 157,
+        "sha256": "8661cd3c576a9d29fa982b1c55ea51917ac00d25d2abc854ecacd247c5e3b104"
+      },
+      {
+        "id": "7",
+        "label": "第7题",
+        "sourcePages": [
+          2
+        ],
+        "src": "exams/e1d40f56b6910e7f/answers-v1/answer-7.webp",
+        "width": 1000,
+        "height": 111,
+        "sha256": "683d895c7e876140c30fc36b638ef583e541d07e9fc7c0aa3d8f385d436cc850"
+      },
+      {
+        "id": "8",
+        "label": "第8题",
+        "sourcePages": [
+          2
+        ],
+        "src": "exams/e1d40f56b6910e7f/answers-v1/answer-8.webp",
+        "width": 1000,
+        "height": 113,
+        "sha256": "62926663d983a60028d2a1722e7584aac029528171bdf14d0fe71ab4fc2596ea"
+      },
+      {
+        "id": "9",
+        "label": "第9题",
+        "sourcePages": [
+          3
+        ],
+        "src": "exams/e1d40f56b6910e7f/answers-v1/answer-9.webp",
+        "width": 1000,
+        "height": 148,
+        "sha256": "1498414f3d6f722563def3976d2ee3f3d985b72a182ead71e395eaabe8109d5a"
+      },
+      {
+        "id": "10",
+        "label": "第10题",
+        "sourcePages": [
+          3
+        ],
+        "src": "exams/e1d40f56b6910e7f/answers-v1/answer-10.webp",
+        "width": 1000,
+        "height": 187,
+        "sha256": "abac009cf80732150166f828b3852b7dd08bcdf5ae66d1545a6c3a351bc92417"
+      },
+      {
+        "id": "11",
+        "label": "第11题",
+        "sourcePages": [
+          3
+        ],
+        "src": "exams/e1d40f56b6910e7f/answers-v1/answer-11.webp",
+        "width": 1002,
+        "height": 187,
+        "sha256": "45e747bccfa8bc5363c19fb5fd1f248e6851d9f2c9efa79702823fdf2b9080b9"
+      },
+      {
+        "id": "12",
+        "label": "第12题",
+        "sourcePages": [
+          3
+        ],
+        "src": "exams/e1d40f56b6910e7f/answers-v1/answer-12.webp",
+        "width": 1000,
+        "height": 350,
+        "sha256": "968d7b37a46ea977af27f43f731884cd72d477332576faf02ac6e25ef72aae5a"
+      },
+      {
+        "id": "13",
+        "label": "第13题",
+        "sourcePages": [
+          3
+        ],
+        "src": "exams/e1d40f56b6910e7f/answers-v1/answer-13.webp",
+        "width": 1000,
+        "height": 224,
+        "sha256": "e96e3e2b8b72f799205041fd16bc36aa1f3c0f0d2008244c7d1d963151d1d857"
+      },
+      {
+        "id": "14",
+        "label": "第14题",
+        "sourcePages": [
+          4
+        ],
+        "src": "exams/e1d40f56b6910e7f/answers-v1/answer-14.webp",
+        "width": 1000,
+        "height": 561,
+        "sha256": "0c568bfd1cb84cd0ef6f6fb9dc23ec5a56a2dd7daafef2b3a3342c226f555085"
+      },
+      {
+        "id": "15",
+        "label": "第15题",
+        "sourcePages": [
+          4
+        ],
+        "src": "exams/e1d40f56b6910e7f/answers-v1/answer-15.webp",
+        "width": 1000,
+        "height": 268,
+        "sha256": "0bf899303f563d5c966173cfc74cba7ef96be641332e6373966f6042fdf22311"
+      }
+    ],
+    "answerSource": "https://www.cc98.org/topic/6751117"
   },
   "cacu_test/25-26微积分模拟.pdf": {
     "sha256": "db684d57560e6be0fb3de1cd75752bfa8f2a93e108720c7a91682ce2d383555e",
@@ -2078,6 +3871,123 @@
     "answerSource": "https://easoncyy.github.io/posts/20261027-calculus-midterm-2024-2025/",
     "answerLicense": "exams/a2ff1a888350e1ef/answers-v1/LICENSE.txt"
   },
+  "linalg_test/16-17线性代数期末真题.pdf": {
+    "sha256": "85612e9453de2f7381523a071caf90c13f6de51820b4814021425bd3d45fbf02",
+    "answersStart": 3,
+    "pages": [
+      {
+        "src": "exams/85612e9453de2f73/page-01.webp",
+        "width": 1191,
+        "height": 1684
+      },
+      {
+        "src": "exams/85612e9453de2f73/page-02.webp",
+        "width": 1191,
+        "height": 1684
+      },
+      {
+        "src": "exams/85612e9453de2f73/page-03.webp",
+        "width": 1191,
+        "height": 1684
+      },
+      {
+        "src": "exams/85612e9453de2f73/page-04.webp",
+        "width": 1191,
+        "height": 1684
+      }
+    ],
+    "answers": [
+      {
+        "id": "1",
+        "label": "第1题",
+        "sourcePages": [
+          3
+        ],
+        "src": "exams/85612e9453de2f73/answers-v1/answer-1.webp",
+        "width": 1000,
+        "height": 213,
+        "sha256": "b7c8a19baa17183a098ecbf26b0e76a453fed47962dd518a7e9f1590c0e0ac60"
+      },
+      {
+        "id": "2",
+        "label": "第2题",
+        "sourcePages": [
+          3
+        ],
+        "src": "exams/85612e9453de2f73/answers-v1/answer-2.webp",
+        "width": 1000,
+        "height": 236,
+        "sha256": "89a7a143023229058082212d67fb594541c59081c2ef8f355ccb16075ccddc7d"
+      },
+      {
+        "id": "3",
+        "label": "第3题",
+        "sourcePages": [
+          3
+        ],
+        "src": "exams/85612e9453de2f73/answers-v1/answer-3.webp",
+        "width": 1000,
+        "height": 299,
+        "sha256": "3fd036a5467636db938531e204fbf1a01a33a2f86001950d2a47ad8457c7c41c"
+      },
+      {
+        "id": "4",
+        "label": "第4题",
+        "sourcePages": [
+          3
+        ],
+        "src": "exams/85612e9453de2f73/answers-v1/answer-4.webp",
+        "width": 1000,
+        "height": 286,
+        "sha256": "cebd5b89b75c16b84f6bb2ce8d34b1b235f5ed60c783ff140d84e040e15f3b07"
+      },
+      {
+        "id": "5",
+        "label": "第5题",
+        "sourcePages": [
+          4
+        ],
+        "src": "exams/85612e9453de2f73/answers-v1/answer-5.webp",
+        "width": 1000,
+        "height": 165,
+        "sha256": "f873ec4060aee5041161289ca89f8724f9bdb2e764a498865c101c3c87fbec51"
+      },
+      {
+        "id": "6",
+        "label": "第6题",
+        "sourcePages": [
+          4
+        ],
+        "src": "exams/85612e9453de2f73/answers-v1/answer-6.webp",
+        "width": 1000,
+        "height": 220,
+        "sha256": "a4ef4e534225813211075c7362d36efe2a775c650fd3426374e49908a9ac9049"
+      },
+      {
+        "id": "7",
+        "label": "第7题",
+        "sourcePages": [
+          4
+        ],
+        "src": "exams/85612e9453de2f73/answers-v1/answer-7.webp",
+        "width": 1000,
+        "height": 127,
+        "sha256": "920fdddfb7ddce9bd3c2b8535ed5bb0f7c47efc744a090cd62c39d38b30131d7"
+      },
+      {
+        "id": "8",
+        "label": "第8题",
+        "sourcePages": [
+          4
+        ],
+        "src": "exams/85612e9453de2f73/answers-v1/answer-8.webp",
+        "width": 1000,
+        "height": 467,
+        "sha256": "1603d066e54d27ccb5848c6ebcc802296933a32e4f5d760377598c902eb85a99"
+      }
+    ],
+    "answerSource": "https://www.cc98.org/topic/6735863"
+  },
   "linalg_test/16-17线性代数真题.pdf": {
     "sha256": "320158659e0ea5052aebecf28e233b8f1d19eece617caa5c7259ba6d38a24665",
     "answersStart": 3,
@@ -2202,6 +4112,123 @@
     ],
     "answerSource": "https://easoncyy.github.io/posts/20261027-linear-algebra-midterm-2016-2017/",
     "answerLicense": "exams/320158659e0ea505/answers-v1/LICENSE.txt"
+  },
+  "linalg_test/17-18线性代数期末真题.pdf": {
+    "sha256": "c165517908cdc1693f0a91165de293dc16c7d7bba85e166fcabcfdd91c8f2db1",
+    "answersStart": 3,
+    "pages": [
+      {
+        "src": "exams/c165517908cdc169/page-01.webp",
+        "width": 1191,
+        "height": 1684
+      },
+      {
+        "src": "exams/c165517908cdc169/page-02.webp",
+        "width": 1191,
+        "height": 1684
+      },
+      {
+        "src": "exams/c165517908cdc169/page-03.webp",
+        "width": 1191,
+        "height": 1684
+      },
+      {
+        "src": "exams/c165517908cdc169/page-04.webp",
+        "width": 1191,
+        "height": 1684
+      }
+    ],
+    "answers": [
+      {
+        "id": "1",
+        "label": "第1题",
+        "sourcePages": [
+          3
+        ],
+        "src": "exams/c165517908cdc169/answers-v1/answer-1.webp",
+        "width": 1000,
+        "height": 228,
+        "sha256": "6a676d0d5691df247c716ee513c858b5969c423c7597115acefe66fd828752a7"
+      },
+      {
+        "id": "2",
+        "label": "第2题",
+        "sourcePages": [
+          3
+        ],
+        "src": "exams/c165517908cdc169/answers-v1/answer-2.webp",
+        "width": 1000,
+        "height": 232,
+        "sha256": "8b30e84450622293162bb4ef566f925a03a26159a7ae4dc9d6012ee29fcc5b52"
+      },
+      {
+        "id": "3",
+        "label": "第3题",
+        "sourcePages": [
+          3
+        ],
+        "src": "exams/c165517908cdc169/answers-v1/answer-3.webp",
+        "width": 1000,
+        "height": 329,
+        "sha256": "f80888e1b7b280be53126c1a622e5763c89ff533c6f26a6c05b01b5fb38e6a68"
+      },
+      {
+        "id": "4",
+        "label": "第4题",
+        "sourcePages": [
+          3
+        ],
+        "src": "exams/c165517908cdc169/answers-v1/answer-4.webp",
+        "width": 1000,
+        "height": 130,
+        "sha256": "7427b6d7c7c4129a962b448861f9e2267187375c4324cb7fb54cf8ce58e16c70"
+      },
+      {
+        "id": "5",
+        "label": "第5题",
+        "sourcePages": [
+          4
+        ],
+        "src": "exams/c165517908cdc169/answers-v1/answer-5.webp",
+        "width": 1000,
+        "height": 196,
+        "sha256": "9e7b674be23493b7b276a29be3a00ba9953f093bb381b989557f1c4fbf1603ad"
+      },
+      {
+        "id": "6",
+        "label": "第6题",
+        "sourcePages": [
+          4
+        ],
+        "src": "exams/c165517908cdc169/answers-v1/answer-6.webp",
+        "width": 1000,
+        "height": 349,
+        "sha256": "660eed4230f9c2b2fbc706a7be03cc5bad4dffed24d0a3c8ac991a284fc6fc72"
+      },
+      {
+        "id": "7",
+        "label": "第7题",
+        "sourcePages": [
+          4
+        ],
+        "src": "exams/c165517908cdc169/answers-v1/answer-7.webp",
+        "width": 1000,
+        "height": 127,
+        "sha256": "3e484257bb442783fcc8adc6bb7768a2956a7e18015b49d603e3b94c4ea0018e"
+      },
+      {
+        "id": "8",
+        "label": "第8题",
+        "sourcePages": [
+          4
+        ],
+        "src": "exams/c165517908cdc169/answers-v1/answer-8.webp",
+        "width": 1000,
+        "height": 208,
+        "sha256": "a89f566192a2d49d0a05e0983c8c75ddb0a1cf87af7636d1a6e1dbe42267275b"
+      }
+    ],
+    "answerSource": "https://www.cc98.org/topic/6735863"
   },
   "linalg_test/17-18线性代数真题.pdf": {
     "sha256": "d82e909b89d2d7ee19fe2fed126e7a54400232a2d201e8202cfe530dd8119b07",
@@ -2328,6 +4355,123 @@
     ],
     "answerSource": "https://easoncyy.github.io/posts/20261027-linear-algebra-midterm-2017-2018/",
     "answerLicense": "exams/d82e909b89d2d7ee/answers-v1/LICENSE.txt"
+  },
+  "linalg_test/18-19线性代数期末真题.pdf": {
+    "sha256": "4144e1eaaed633b3b1fa6cd82834e34e01d4edb634fd28184f90d8d65fa4afed",
+    "answersStart": 3,
+    "pages": [
+      {
+        "src": "exams/4144e1eaaed633b3/page-01.webp",
+        "width": 1191,
+        "height": 1684
+      },
+      {
+        "src": "exams/4144e1eaaed633b3/page-02.webp",
+        "width": 1191,
+        "height": 1684
+      },
+      {
+        "src": "exams/4144e1eaaed633b3/page-03.webp",
+        "width": 1191,
+        "height": 1684
+      },
+      {
+        "src": "exams/4144e1eaaed633b3/page-04.webp",
+        "width": 1191,
+        "height": 1684
+      }
+    ],
+    "answers": [
+      {
+        "id": "1",
+        "label": "第1题",
+        "sourcePages": [
+          3
+        ],
+        "src": "exams/4144e1eaaed633b3/answers-v1/answer-1.webp",
+        "width": 1000,
+        "height": 202,
+        "sha256": "e9e48f3d4e17f4393644b13eded0db606938d425d3e5a3648a0cce764b738e3f"
+      },
+      {
+        "id": "2",
+        "label": "第2题",
+        "sourcePages": [
+          3
+        ],
+        "src": "exams/4144e1eaaed633b3/answers-v1/answer-2.webp",
+        "width": 1000,
+        "height": 245,
+        "sha256": "f76d358b2bb9bdcda61db9bbe39a776b2eb81f1ee00f67a6514e292758d400f5"
+      },
+      {
+        "id": "3",
+        "label": "第3题",
+        "sourcePages": [
+          3
+        ],
+        "src": "exams/4144e1eaaed633b3/answers-v1/answer-3.webp",
+        "width": 1000,
+        "height": 267,
+        "sha256": "6d208857245a5b8d702190160e430008e1c4c4efa149c77b28fca082e991c568"
+      },
+      {
+        "id": "4",
+        "label": "第4题",
+        "sourcePages": [
+          3
+        ],
+        "src": "exams/4144e1eaaed633b3/answers-v1/answer-4.webp",
+        "width": 1000,
+        "height": 258,
+        "sha256": "2582df56faaa6ba49edc839c1f179c20395c4d867b26fdbfe60f7e7844d7068f"
+      },
+      {
+        "id": "5",
+        "label": "第5题",
+        "sourcePages": [
+          4
+        ],
+        "src": "exams/4144e1eaaed633b3/answers-v1/answer-5.webp",
+        "width": 1000,
+        "height": 349,
+        "sha256": "657f7c6709c1a097aa9cda706b843a4daa2bf506ba71207ee8b57faed5699975"
+      },
+      {
+        "id": "6",
+        "label": "第6题",
+        "sourcePages": [
+          4
+        ],
+        "src": "exams/4144e1eaaed633b3/answers-v1/answer-6.webp",
+        "width": 1000,
+        "height": 198,
+        "sha256": "a8c79ba2bd318675280a3dc98001f9e36377c752f3e28277970365416b1455ae"
+      },
+      {
+        "id": "7",
+        "label": "第7题",
+        "sourcePages": [
+          4
+        ],
+        "src": "exams/4144e1eaaed633b3/answers-v1/answer-7.webp",
+        "width": 1000,
+        "height": 127,
+        "sha256": "35ab7ae4dc814cdb19b606c46cf7dbfe8c01b6fe2d742d2b057c1de560551d7b"
+      },
+      {
+        "id": "8",
+        "label": "第8题",
+        "sourcePages": [
+          4
+        ],
+        "src": "exams/4144e1eaaed633b3/answers-v1/answer-8.webp",
+        "width": 1000,
+        "height": 193,
+        "sha256": "2bd49d1fde43d65cbee54383e2f54d2a4104c5c7663f734ef871cfa9c680e50f"
+      }
+    ],
+    "answerSource": "https://www.cc98.org/topic/6735863"
   },
   "linalg_test/18-19线性代数真题.pdf": {
     "sha256": "d054644263283b2abb6eeaad36147c53116d35170bb9e917a3139fa65c79085a",
@@ -2462,6 +4606,134 @@
     ],
     "answerSource": "https://easoncyy.github.io/posts/20261027-linear-algebra-midterm-2018-2019/",
     "answerLicense": "exams/d054644263283b2a/answers-v1/LICENSE.txt"
+  },
+  "linalg_test/19-20线性代数期末真题.pdf": {
+    "sha256": "b13da65edfaa691e20661ec5303ee844c9a13d402d3077a9f84d7ac21f319877",
+    "answersStart": 3,
+    "pages": [
+      {
+        "src": "exams/b13da65edfaa691e/page-01.webp",
+        "width": 1191,
+        "height": 1684
+      },
+      {
+        "src": "exams/b13da65edfaa691e/page-02.webp",
+        "width": 1191,
+        "height": 1684
+      },
+      {
+        "src": "exams/b13da65edfaa691e/page-03.webp",
+        "width": 1191,
+        "height": 1684
+      },
+      {
+        "src": "exams/b13da65edfaa691e/page-04.webp",
+        "width": 1191,
+        "height": 1684
+      }
+    ],
+    "answers": [
+      {
+        "id": "1",
+        "label": "第1题",
+        "sourcePages": [
+          3
+        ],
+        "src": "exams/b13da65edfaa691e/answers-v1/answer-1.webp",
+        "width": 1000,
+        "height": 205,
+        "sha256": "3a1afe301fd493a5392e463da0cd932d6775414ee217f89cb7d61ca330ebc958"
+      },
+      {
+        "id": "2",
+        "label": "第2题",
+        "sourcePages": [
+          3
+        ],
+        "src": "exams/b13da65edfaa691e/answers-v1/answer-2.webp",
+        "width": 1000,
+        "height": 307,
+        "sha256": "216d0c4fc7de52c618a716138a544c3d8362bd33a9419aacf06e0c94c2a7dc06"
+      },
+      {
+        "id": "3",
+        "label": "第3题",
+        "sourcePages": [
+          3
+        ],
+        "src": "exams/b13da65edfaa691e/answers-v1/answer-3.webp",
+        "width": 1000,
+        "height": 284,
+        "sha256": "5a73ea78e2aa43758b6d784d14640307c9e9b9fd0d42300261ea4f2f01e0da10"
+      },
+      {
+        "id": "4",
+        "label": "第4题",
+        "sourcePages": [
+          3
+        ],
+        "src": "exams/b13da65edfaa691e/answers-v1/answer-4.webp",
+        "width": 1000,
+        "height": 389,
+        "sha256": "734c371186a713d560f571e92d183fdd26d5cfeef362c565a8716140f7106f0f"
+      },
+      {
+        "id": "5",
+        "label": "第5题",
+        "sourcePages": [
+          4
+        ],
+        "src": "exams/b13da65edfaa691e/answers-v1/answer-5.webp",
+        "width": 1000,
+        "height": 127,
+        "sha256": "c340a819b6cdcfd40121d0f4488d600cc15c834cc74d26624599aacad84c179b"
+      },
+      {
+        "id": "6",
+        "label": "第6题",
+        "sourcePages": [
+          4
+        ],
+        "src": "exams/b13da65edfaa691e/answers-v1/answer-6.webp",
+        "width": 1000,
+        "height": 127,
+        "sha256": "a3ac6f8b1197d99c36454fb41096130dfd41d5a6726b19867e88587088bc3e29"
+      },
+      {
+        "id": "7",
+        "label": "第7题",
+        "sourcePages": [
+          4
+        ],
+        "src": "exams/b13da65edfaa691e/answers-v1/answer-7.webp",
+        "width": 1000,
+        "height": 196,
+        "sha256": "2872e29dd6006ffe040a199352af82e6033f21c073bdf81d02cfc1a92ac6aa05"
+      },
+      {
+        "id": "8",
+        "label": "第8题",
+        "sourcePages": [
+          4
+        ],
+        "src": "exams/b13da65edfaa691e/answers-v1/answer-8.webp",
+        "width": 1000,
+        "height": 228,
+        "sha256": "7e4334916d9b925727beca0c24cb07591b000e3b6a4415e688dcba8a7ca92a21"
+      },
+      {
+        "id": "9",
+        "label": "第9题",
+        "sourcePages": [
+          4
+        ],
+        "src": "exams/b13da65edfaa691e/answers-v1/answer-9.webp",
+        "width": 1000,
+        "height": 266,
+        "sha256": "cfaee38d3bdf6233d4a38cd1fe4d9c63088b4fffbdc4b9dc7115c9e6ed47d294"
+      }
+    ],
+    "answerSource": "https://www.cc98.org/topic/6735863"
   },
   "linalg_test/19-20线性代数真题.pdf": {
     "sha256": "19a9baac55a9ec4cc33f4801e4a3360391f134fdb869a5fc5879ec63cb48db5b",
@@ -2604,6 +4876,123 @@
     "answerSource": "https://easoncyy.github.io/posts/20261027-linear-algebra-midterm-2019-2020/",
     "answerLicense": "exams/19a9baac55a9ec4c/answers-v1/LICENSE.txt"
   },
+  "linalg_test/20-21线性代数期末真题.pdf": {
+    "sha256": "5bf1d8397d2dffcc3c847bb64ae81c67ce298c0e03d635d34dc0860107fcf6e7",
+    "answersStart": 3,
+    "pages": [
+      {
+        "src": "exams/5bf1d8397d2dffcc/page-01.webp",
+        "width": 1191,
+        "height": 1684
+      },
+      {
+        "src": "exams/5bf1d8397d2dffcc/page-02.webp",
+        "width": 1191,
+        "height": 1684
+      },
+      {
+        "src": "exams/5bf1d8397d2dffcc/page-03.webp",
+        "width": 1191,
+        "height": 1684
+      },
+      {
+        "src": "exams/5bf1d8397d2dffcc/page-04.webp",
+        "width": 1191,
+        "height": 1684
+      }
+    ],
+    "answers": [
+      {
+        "id": "1",
+        "label": "第1题",
+        "sourcePages": [
+          3
+        ],
+        "src": "exams/5bf1d8397d2dffcc/answers-v1/answer-1.webp",
+        "width": 1000,
+        "height": 265,
+        "sha256": "095bc3d51711c88373da92cf686feab9997fd7ce5cae4e7dab19cedc9ef79d57"
+      },
+      {
+        "id": "2",
+        "label": "第2题",
+        "sourcePages": [
+          3
+        ],
+        "src": "exams/5bf1d8397d2dffcc/answers-v1/answer-2.webp",
+        "width": 1000,
+        "height": 416,
+        "sha256": "1935c5e3d0dc10f0b36158d33391e243ee09f56956fddbbc0e4320e9524a6850"
+      },
+      {
+        "id": "3",
+        "label": "第3题",
+        "sourcePages": [
+          3
+        ],
+        "src": "exams/5bf1d8397d2dffcc/answers-v1/answer-3.webp",
+        "width": 1000,
+        "height": 263,
+        "sha256": "d422b7e1e1fd0745cadcf9fb0d440a3e3c97791c885777f980bfdf0b2673fd83"
+      },
+      {
+        "id": "4",
+        "label": "第4题",
+        "sourcePages": [
+          3
+        ],
+        "src": "exams/5bf1d8397d2dffcc/answers-v1/answer-4.webp",
+        "width": 1000,
+        "height": 313,
+        "sha256": "49eeef360c010102fdef1d2e5a6df53ed13c45f155676784aa84e8713b2dda8b"
+      },
+      {
+        "id": "5",
+        "label": "第5题",
+        "sourcePages": [
+          4
+        ],
+        "src": "exams/5bf1d8397d2dffcc/answers-v1/answer-5.webp",
+        "width": 1000,
+        "height": 217,
+        "sha256": "7cc6f131306c20985c22c283b53ded06faf784ff51f9e3dbd9ad2598d8e2c4f9"
+      },
+      {
+        "id": "6",
+        "label": "第6题",
+        "sourcePages": [
+          4
+        ],
+        "src": "exams/5bf1d8397d2dffcc/answers-v1/answer-6.webp",
+        "width": 1000,
+        "height": 127,
+        "sha256": "489c8ac21e6cdc399cd5c38f5f95264354dd2b550f0d6838bae7e25e1b587b3f"
+      },
+      {
+        "id": "7",
+        "label": "第7题",
+        "sourcePages": [
+          4
+        ],
+        "src": "exams/5bf1d8397d2dffcc/answers-v1/answer-7.webp",
+        "width": 1000,
+        "height": 321,
+        "sha256": "5ebff78c7c755326aaa168933a4467b2f4d226a53eb3d33a067aa28b8b487734"
+      },
+      {
+        "id": "8",
+        "label": "第8题",
+        "sourcePages": [
+          4
+        ],
+        "src": "exams/5bf1d8397d2dffcc/answers-v1/answer-8.webp",
+        "width": 1000,
+        "height": 244,
+        "sha256": "60cb8a2fc780a266da0bfab01d2c5b25950875787af1d8196d03a374a6880822"
+      }
+    ],
+    "answerSource": "https://www.cc98.org/topic/6735863"
+  },
   "linalg_test/20-21线性代数真题.pdf": {
     "sha256": "7847ee5087d462805158ec4bf046beac51ae59892e5602262610975ed0672f19",
     "answersStart": 4,
@@ -2745,6 +5134,123 @@
     ],
     "answerSource": "https://easoncyy.github.io/posts/20261027-linear-algebra-midterm-2020-2021/",
     "answerLicense": "exams/7847ee5087d46280/answers-v1/LICENSE.txt"
+  },
+  "linalg_test/21-22线性代数期末真题.pdf": {
+    "sha256": "d4ae33f2aace6dfcdafbd67450be83fc0d780e02b5bb1cb81cba3a0b1276ff43",
+    "answersStart": 3,
+    "pages": [
+      {
+        "src": "exams/d4ae33f2aace6dfc/page-01.webp",
+        "width": 1191,
+        "height": 1684
+      },
+      {
+        "src": "exams/d4ae33f2aace6dfc/page-02.webp",
+        "width": 1191,
+        "height": 1684
+      },
+      {
+        "src": "exams/d4ae33f2aace6dfc/page-03.webp",
+        "width": 1191,
+        "height": 1684
+      },
+      {
+        "src": "exams/d4ae33f2aace6dfc/page-04.webp",
+        "width": 1191,
+        "height": 1684
+      }
+    ],
+    "answers": [
+      {
+        "id": "1",
+        "label": "第1题",
+        "sourcePages": [
+          3
+        ],
+        "src": "exams/d4ae33f2aace6dfc/answers-v1/answer-1.webp",
+        "width": 1000,
+        "height": 127,
+        "sha256": "c964977565563a20c29f865d0af25a41c0050292c1a61f32874a43bb28d2b5c9"
+      },
+      {
+        "id": "2",
+        "label": "第2题",
+        "sourcePages": [
+          3
+        ],
+        "src": "exams/d4ae33f2aace6dfc/answers-v1/answer-2.webp",
+        "width": 1000,
+        "height": 197,
+        "sha256": "bc75cc6ce016ca792381cd1a77a834ece88d31799743eb68c244db80bcf36fc9"
+      },
+      {
+        "id": "3",
+        "label": "第3题",
+        "sourcePages": [
+          3
+        ],
+        "src": "exams/d4ae33f2aace6dfc/answers-v1/answer-3.webp",
+        "width": 1000,
+        "height": 206,
+        "sha256": "2701f741f4d86553ef3932bd39a42c8c880e318228f36cfb419c113ceeb1e414"
+      },
+      {
+        "id": "4",
+        "label": "第4题",
+        "sourcePages": [
+          3
+        ],
+        "src": "exams/d4ae33f2aace6dfc/answers-v1/answer-4.webp",
+        "width": 1000,
+        "height": 238,
+        "sha256": "da52c1975f3f5dab5501ed560b97d2039f5a28a40e0adeac2ed1e347b7caf2c0"
+      },
+      {
+        "id": "5",
+        "label": "第5题",
+        "sourcePages": [
+          4
+        ],
+        "src": "exams/d4ae33f2aace6dfc/answers-v1/answer-5.webp",
+        "width": 1000,
+        "height": 339,
+        "sha256": "f76c39cf93129a991dd331ecc22e8d221e9442fd98772d2d73cad645126a7930"
+      },
+      {
+        "id": "6",
+        "label": "第6题",
+        "sourcePages": [
+          4
+        ],
+        "src": "exams/d4ae33f2aace6dfc/answers-v1/answer-6.webp",
+        "width": 1000,
+        "height": 127,
+        "sha256": "9340db5e7335d490eced74e0f72f5778d7792d9fc524c5fc1526228bf5096c27"
+      },
+      {
+        "id": "7",
+        "label": "第7题",
+        "sourcePages": [
+          4
+        ],
+        "src": "exams/d4ae33f2aace6dfc/answers-v1/answer-7.webp",
+        "width": 1000,
+        "height": 196,
+        "sha256": "9b95e9930c1fe79300f8d7ebde8259e8d37143acc61fa47a31f6e28bbfca0118"
+      },
+      {
+        "id": "8",
+        "label": "第8题",
+        "sourcePages": [
+          4
+        ],
+        "src": "exams/d4ae33f2aace6dfc/answers-v1/answer-8.webp",
+        "width": 1000,
+        "height": 199,
+        "sha256": "25eb21c9cce562c43663e16a320c60554d52a1303328bf0babbde1af2ff6b1d1"
+      }
+    ],
+    "answerSource": "https://www.cc98.org/topic/6735863"
   },
   "linalg_test/21-22线性代数真题.pdf": {
     "sha256": "129009264a704f60ee7d04572afcdf609237c2fe0510bfa989a8a330bf59acd3",
@@ -2898,6 +5404,123 @@
     "answerSource": "https://easoncyy.github.io/posts/20261027-linear-algebra-midterm-2021-2022/",
     "answerLicense": "exams/129009264a704f60/answers-v1/LICENSE.txt"
   },
+  "linalg_test/22-23线性代数期末真题.pdf": {
+    "sha256": "d33895319124f6b3602cb302adc015312359add5c79442a4713622de9aba9037",
+    "answersStart": 3,
+    "pages": [
+      {
+        "src": "exams/d33895319124f6b3/page-01.webp",
+        "width": 1191,
+        "height": 1684
+      },
+      {
+        "src": "exams/d33895319124f6b3/page-02.webp",
+        "width": 1191,
+        "height": 1684
+      },
+      {
+        "src": "exams/d33895319124f6b3/page-03.webp",
+        "width": 1191,
+        "height": 1684
+      },
+      {
+        "src": "exams/d33895319124f6b3/page-04.webp",
+        "width": 1191,
+        "height": 1684
+      }
+    ],
+    "answers": [
+      {
+        "id": "1",
+        "label": "第1题",
+        "sourcePages": [
+          3
+        ],
+        "src": "exams/d33895319124f6b3/answers-v1/answer-1.webp",
+        "width": 1000,
+        "height": 272,
+        "sha256": "80248da84a7af1a34436c7aebc8166ff4176c157aa87b2a563dead93f1bb3825"
+      },
+      {
+        "id": "2",
+        "label": "第2题",
+        "sourcePages": [
+          3
+        ],
+        "src": "exams/d33895319124f6b3/answers-v1/answer-2.webp",
+        "width": 1000,
+        "height": 192,
+        "sha256": "d7f91b2588cdf827157b0d2b755852721d5121a07499433e5b60f21ba994e053"
+      },
+      {
+        "id": "3",
+        "label": "第3题",
+        "sourcePages": [
+          3
+        ],
+        "src": "exams/d33895319124f6b3/answers-v1/answer-3.webp",
+        "width": 1000,
+        "height": 174,
+        "sha256": "922ebd6fab6482a2c96defa90d9fa20f33a3d99de7fa40ee00bc8c0b2cbfe73c"
+      },
+      {
+        "id": "4",
+        "label": "第4题",
+        "sourcePages": [
+          3
+        ],
+        "src": "exams/d33895319124f6b3/answers-v1/answer-4.webp",
+        "width": 1000,
+        "height": 417,
+        "sha256": "0cc9fd34ff41f46a1b5cff2d301cf2da7c916b9175901d9b5ce6e45a6325f559"
+      },
+      {
+        "id": "5",
+        "label": "第5题",
+        "sourcePages": [
+          4
+        ],
+        "src": "exams/d33895319124f6b3/answers-v1/answer-5.webp",
+        "width": 1000,
+        "height": 433,
+        "sha256": "f032abddc894b02bac297e1d268e6d76f93f1b9b2418eda651750c8c3e1b5bcf"
+      },
+      {
+        "id": "6",
+        "label": "第6题",
+        "sourcePages": [
+          4
+        ],
+        "src": "exams/d33895319124f6b3/answers-v1/answer-6.webp",
+        "width": 1000,
+        "height": 127,
+        "sha256": "a867b02cc848ea6aeb008c9e99b333a7ea52744d9eac97d695740db118ec7baf"
+      },
+      {
+        "id": "7",
+        "label": "第7题",
+        "sourcePages": [
+          4
+        ],
+        "src": "exams/d33895319124f6b3/answers-v1/answer-7.webp",
+        "width": 1000,
+        "height": 127,
+        "sha256": "504a677c29a497cd177447bd6e660dc1daf6cb788d029ae2968816189d422984"
+      },
+      {
+        "id": "8",
+        "label": "第8题",
+        "sourcePages": [
+          4
+        ],
+        "src": "exams/d33895319124f6b3/answers-v1/answer-8.webp",
+        "width": 1000,
+        "height": 199,
+        "sha256": "6b05d890f8b46d3816fbd9f396c081105205336535b5b43d1df3df72117577d4"
+      }
+    ],
+    "answerSource": "https://www.cc98.org/topic/6735863"
+  },
   "linalg_test/22-23线性代数真题.pdf": {
     "sha256": "2ea099a89779e68d1ddba1c93868af974eb67fba9f1f51c6c721fe32ef93da5f",
     "answersStart": 4,
@@ -3045,6 +5668,240 @@
     ],
     "answerSource": "https://easoncyy.github.io/posts/20261027-linear-algebra-midterm-2022-2023/",
     "answerLicense": "exams/2ea099a89779e68d/answers-v1/LICENSE.txt"
+  },
+  "linalg_test/23-24线性代数期末真题.pdf": {
+    "sha256": "01b5946dd0a037b699e8b27507c12f352695a22bc1ce511542f895079566ab2a",
+    "answersStart": 3,
+    "pages": [
+      {
+        "src": "exams/01b5946dd0a037b6/page-01.webp",
+        "width": 1191,
+        "height": 1684
+      },
+      {
+        "src": "exams/01b5946dd0a037b6/page-02.webp",
+        "width": 1191,
+        "height": 1684
+      },
+      {
+        "src": "exams/01b5946dd0a037b6/page-03.webp",
+        "width": 1191,
+        "height": 1684
+      },
+      {
+        "src": "exams/01b5946dd0a037b6/page-04.webp",
+        "width": 1191,
+        "height": 1684
+      }
+    ],
+    "answers": [
+      {
+        "id": "1",
+        "label": "第1题",
+        "sourcePages": [
+          3
+        ],
+        "src": "exams/01b5946dd0a037b6/answers-v1/answer-1.webp",
+        "width": 1000,
+        "height": 127,
+        "sha256": "73123a9d6f10d7281126598f62c27b5a9311c083eb8d00933f909b751567180f"
+      },
+      {
+        "id": "2",
+        "label": "第2题",
+        "sourcePages": [
+          3
+        ],
+        "src": "exams/01b5946dd0a037b6/answers-v1/answer-2.webp",
+        "width": 1000,
+        "height": 430,
+        "sha256": "7f1403fc8aef990cd945c8325836557fe0aaeca3d2a661161deb6f1b85a63bcf"
+      },
+      {
+        "id": "3",
+        "label": "第3题",
+        "sourcePages": [
+          3
+        ],
+        "src": "exams/01b5946dd0a037b6/answers-v1/answer-3.webp",
+        "width": 1000,
+        "height": 197,
+        "sha256": "291a667ddeec14efefc08956d4a67a8196de3f89164c26ea6761810c49361af6"
+      },
+      {
+        "id": "4",
+        "label": "第4题",
+        "sourcePages": [
+          3
+        ],
+        "src": "exams/01b5946dd0a037b6/answers-v1/answer-4.webp",
+        "width": 1000,
+        "height": 167,
+        "sha256": "628c0d284efc73d20bab97b369dd70a641bd6fb53581e536f51e43a9d00398e5"
+      },
+      {
+        "id": "5",
+        "label": "第5题",
+        "sourcePages": [
+          4
+        ],
+        "src": "exams/01b5946dd0a037b6/answers-v1/answer-5.webp",
+        "width": 1000,
+        "height": 234,
+        "sha256": "b8093e7abe1896032680973043e01f64d4ec0a760d4bbdfea7d642cf5b6d6386"
+      },
+      {
+        "id": "6",
+        "label": "第6题",
+        "sourcePages": [
+          4
+        ],
+        "src": "exams/01b5946dd0a037b6/answers-v1/answer-6.webp",
+        "width": 1000,
+        "height": 127,
+        "sha256": "06c905c531e038f5c95f174b83056cdfce0fe93eccc6191a18153305e9747aa9"
+      },
+      {
+        "id": "7",
+        "label": "第7题",
+        "sourcePages": [
+          4
+        ],
+        "src": "exams/01b5946dd0a037b6/answers-v1/answer-7.webp",
+        "width": 1000,
+        "height": 159,
+        "sha256": "9304bf0cff56c27d2269779f8348c024d12de8b360be558bd684860d13e27e4e"
+      },
+      {
+        "id": "8",
+        "label": "第8题",
+        "sourcePages": [
+          4
+        ],
+        "src": "exams/01b5946dd0a037b6/answers-v1/answer-8.webp",
+        "width": 1000,
+        "height": 255,
+        "sha256": "5dfc18d78ac01412dfaaf31fe08a17ab12c28ebd3d70e175f92cbd1f6fd83ebf"
+      }
+    ],
+    "answerSource": "https://www.cc98.org/topic/6735863"
+  },
+  "linalg_test/24-25线性代数期末真题.pdf": {
+    "sha256": "441cd95de958f65d68037755b0fca0dd196be3a7dfb8617457de7fc1e30b39f3",
+    "answersStart": 3,
+    "pages": [
+      {
+        "src": "exams/441cd95de958f65d/page-01.webp",
+        "width": 1191,
+        "height": 1684
+      },
+      {
+        "src": "exams/441cd95de958f65d/page-02.webp",
+        "width": 1191,
+        "height": 1684
+      },
+      {
+        "src": "exams/441cd95de958f65d/page-03.webp",
+        "width": 1191,
+        "height": 1684
+      },
+      {
+        "src": "exams/441cd95de958f65d/page-04.webp",
+        "width": 1191,
+        "height": 1684
+      }
+    ],
+    "answers": [
+      {
+        "id": "1",
+        "label": "第1题",
+        "sourcePages": [
+          3
+        ],
+        "src": "exams/441cd95de958f65d/answers-v1/answer-1.webp",
+        "width": 1000,
+        "height": 257,
+        "sha256": "77bcab244361612ee8d267b4a15effa10b05cfa8ce84a5634429413aea31c3af"
+      },
+      {
+        "id": "2",
+        "label": "第2题",
+        "sourcePages": [
+          3
+        ],
+        "src": "exams/441cd95de958f65d/answers-v1/answer-2.webp",
+        "width": 1000,
+        "height": 165,
+        "sha256": "6f64d2b7ec67b03bff85b01a4a67b8bc7c7e9b6bed878cd1348609e6a5f636d0"
+      },
+      {
+        "id": "3",
+        "label": "第3题",
+        "sourcePages": [
+          3
+        ],
+        "src": "exams/441cd95de958f65d/answers-v1/answer-3.webp",
+        "width": 1000,
+        "height": 329,
+        "sha256": "2193a3ee116ca79a79a62b097ba14ecaab23fcdfa3cf87a3c0a6e83945b0cce0"
+      },
+      {
+        "id": "4",
+        "label": "第4题",
+        "sourcePages": [
+          3
+        ],
+        "src": "exams/441cd95de958f65d/answers-v1/answer-4.webp",
+        "width": 1000,
+        "height": 208,
+        "sha256": "70df20f59139abd21708da0fdf8257fa3a70c4458a6d2bd3f48092efbbb162e7"
+      },
+      {
+        "id": "5",
+        "label": "第5题",
+        "sourcePages": [
+          4
+        ],
+        "src": "exams/441cd95de958f65d/answers-v1/answer-5.webp",
+        "width": 1000,
+        "height": 336,
+        "sha256": "c3b1e8b3faa32bbbafd5a4b53fc10a1ed1528e0fb0cb8a60672a65f175485467"
+      },
+      {
+        "id": "6",
+        "label": "第6题",
+        "sourcePages": [
+          4
+        ],
+        "src": "exams/441cd95de958f65d/answers-v1/answer-6.webp",
+        "width": 1000,
+        "height": 278,
+        "sha256": "70a1f155dad7f200e20ded5b200f73747e45413f9f60b81356531e292c2c1e0b"
+      },
+      {
+        "id": "7",
+        "label": "第7题",
+        "sourcePages": [
+          4
+        ],
+        "src": "exams/441cd95de958f65d/answers-v1/answer-7.webp",
+        "width": 1000,
+        "height": 196,
+        "sha256": "f15d7ab474c331746deb24ea5780f8e0b528406e6e55feab589871620bace2e5"
+      },
+      {
+        "id": "8",
+        "label": "第8题",
+        "sourcePages": [
+          4
+        ],
+        "src": "exams/441cd95de958f65d/answers-v1/answer-8.webp",
+        "width": 1000,
+        "height": 228,
+        "sha256": "aedf06e165f0dbcb047a3081c71bae0d476589d5cf79b63756a1f12e153800b3"
+      }
+    ],
+    "answerSource": "https://www.cc98.org/topic/6735863"
   },
   "linalg_test/24-25线性代数真题.pdf": {
     "sha256": "587fc44140b73dd8e8845b583a06d9a5f60b8c61dfc34d4b42570915b324b2d8",

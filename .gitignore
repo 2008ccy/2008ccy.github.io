@@ -43,3 +43,6 @@ compose.override.yaml
 
 # Full source stays local; publish note_cacu_1..10.pdf excerpts and reader images instead.
 微积分11.4.pdf
+
+# Local standalone exam PDFs exported from CC98 (published combined versions live in test/).
+/final_exams/
